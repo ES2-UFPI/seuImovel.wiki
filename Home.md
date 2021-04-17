@@ -1,2 +1,2 @@
 Bem-Vindo a wiki do Seu Imóvel!
-[[https://lh3.googleusercontent.com/proxy/932d1KStU8nqFYC4SRvrB7FPgWTMrQq-9HU4c8wJ14lLtSRqzUrXbHHi2Wr9AicnsNzGKDWFW_ocn0HQAN9ieXqCtiltXJdldXlka3L3y4VWekvjr4uFDwhdDZKNjPHX6sFF50ZQVbDdCKJAJOwkSu-POkD2FXAn9Zw]]
+[[http://seuimovel.vistatemporario.com.br/wp-content/uploads/2018/02/Seu-Im%C3%B3vel-logomarca-2.png]]
