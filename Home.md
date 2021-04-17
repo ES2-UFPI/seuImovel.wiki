@@ -3,5 +3,5 @@
 
 ## Documentos do projeto
 * [Especificação dos Requisitos de Software](https://docs.google.com/document/d/1mqKlyNwd16YG5vKf3XAnkfEMasnJA3ng/edit)
-
+* [Arquitetura de Software](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software)
 
