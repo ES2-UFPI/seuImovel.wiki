@@ -7,4 +7,11 @@
 
 ## Visão Geral
 
-Nessa aplicação utilizaremos a arquitetura de camadas, visto que podemos conseguimos separar a complexidade do software de forma hierárquica.  
+Nessa aplicação utilizaremos a arquitetura de camadas, visto que podemos separar a complexidade do software de forma hierárquica. Com isso teremos 
+3 camadas:
+
+### Interface do Usuário
+Essa parte é a que fica responsável pela interação com o usuário final, nessa camada há a exibição de informação, assim como coleta e processamento de entradas do usuário. Esta camada será uma aplicação mobile implementada em React Native com expo.  
+
+### Lógica de Negócio
+
