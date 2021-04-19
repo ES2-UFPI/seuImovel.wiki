@@ -7,3 +7,4 @@
 
 ## Visão Geral
 
+Nessa aplicação utilizaremos a arquitetura de camadas, visto que podemos conseguimos separar a complexidade do software de forma hierárquica.  
