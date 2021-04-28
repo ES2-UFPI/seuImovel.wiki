@@ -16,6 +16,14 @@ Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco d
 
 ## Detalhamento dos módulos
 
+### Aplicação Mobile
+Este é um módulo da camada lógica responsável por permitir a interação do usuário com o sistema para cada interação, realizar uma ou mais requisições para a camada lógica. Esse módulo possui os seguintes submódulos:
+
+### Interação
+Submódulo responsável pela interação do usuário com as camadas lógicas da aplicação. Neste, o usuário pode enviar ou receber dados diretamente da API Rest.
+
+### API Rest
+Submódulo responsável por receber e enviar requisições para o servidor através de uma conexão HTTP/HTTPS. Os dados enviados para o servidor são obtidos através do submódulo de Interação e os dados recebidos do servidor são enviados também para o submódulo de Interação, para que ele possa exibi-los ao cliente.
 
 
 ## Diagrama de implantação
