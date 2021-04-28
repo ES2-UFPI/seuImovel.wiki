@@ -13,3 +13,31 @@ Essa parte é a que fica responsável pela interação com o usuário final, nes
 
 ### Camada de Dados
 Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco de dados do **Firebase** - **Cloud Firestore**
+
+## Detalhamento dos módulos
+
+
+
+
+
+
+
+
+## Diagrama de implantação
+
+
+
+
+
+
+
+
+
+
+## Definição Tecnológica
+### React Native
+Possibilita o desenvolvimento de aplicações mobile, tanto para Android, como para iOS. Uso desta Framework para a implementação do Front-End, utilizando apenas Javascript/TypeScript, no caso deste projeto, será implementado usado Javascript.
+### Node.js
+Software de código aberto, multiplataforma, que executa códigos JavaScript/TypeScript no backend/servidor e frontend/interface, no caso, deste software, será implementado no backend(API REST) com JavaScript, permitindo todos tipos de requisições HTTP para o FrontEnd.
+### Cloud Firestore
+Banco de dados flexível e escalonável para desenvolvimento focado em dispositivos móveis, Web e servidores a partir do Firebase e do Google Cloud, utilizado como Banco de Dados principal desta aplicação.
