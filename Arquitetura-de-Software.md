@@ -15,13 +15,6 @@ Essa parte é a que fica responsável pela interação com o usuário final, nes
 Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco de dados do **Firebase** - **Cloud Firestore**
 
 ## Detalhamento dos módulos
-### Aplicação Mobile
-Este é um módulo da camada lógica responsável por permitir a interação do usuário com o sistema para cada interação, realizar uma ou mais requisições para a camada lógica. Esse módulo possui os seguintes submódulos:
-
-#### Interação
-
-
-
 
 
 
