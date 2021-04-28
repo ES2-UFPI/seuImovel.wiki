@@ -12,4 +12,4 @@ Essa parte é a que fica responsável pela interação com o usuário final, nes
 É nessa camada que fica toda a parte funcional da aplicação, é onde ficam as regras de negócio. No **Seu Imóvel** utilizaremos um padrão Rest, que é um conjunto de boas práticas utilizadas nas requisições HTTP. 
 
 ### Camada de Dados
-Nesta última camada é onde os dados serão persistidos. E utilizaremos o **Firebase**
+Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco de dados do **Firebase** - **Cloud Firestore**
