@@ -14,7 +14,9 @@ Essa parte é a que fica responsável pela interação com o usuário final, nes
 ### Camada de Dados
 Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco de dados do **Firebase** - **Cloud Firestore**
 
-## Detalhamento dos módulos
+***
+
+## Detalhamento dos Módulos
 
 ### Aplicação Mobile
 Este é um módulo da camada lógica responsável por permitir a interação do usuário com o sistema para cada interação, realizar uma ou mais requisições para a camada lógica. Esse módulo possui os seguintes submódulos:
@@ -25,15 +27,14 @@ Submódulo responsável pela interação do usuário com as camadas lógicas da 
 ### API Rest
 Submódulo responsável por receber e enviar requisições para o servidor através de uma conexão HTTP/HTTPS. Os dados enviados para o servidor são obtidos através do submódulo de Interação e os dados recebidos do servidor são enviados também para o submódulo de Interação, para que ele possa exibi-los ao cliente.
 
+***
 
-## Diagrama de implantação
+
+## Diagrama de Implantação
 ![Diagrama de Implantação - Explicação](https://imgur.com/X7AxU7z.png)
 
 
-
-
-
-
+***
 
 
 ## Definição Tecnológica
