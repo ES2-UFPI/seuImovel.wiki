@@ -27,8 +27,7 @@ Submódulo responsável por receber e enviar requisições para o servidor atrav
 
 
 ## Diagrama de implantação
-
-
+![Diagrama de Implantação - Explicação](https://imgur.com/X7AxU7z.png)
 
 
 
@@ -41,6 +40,8 @@ Submódulo responsável por receber e enviar requisições para o servidor atrav
 ### React Native
 Possibilita o desenvolvimento de aplicações mobile, tanto para Android, como para iOS. Uso desta Framework para a implementação do Front-End, utilizando apenas Javascript/TypeScript, no caso deste projeto, será implementado usado Javascript.
 ### Node.js
-Software de código aberto, multiplataforma, que executa códigos JavaScript/TypeScript no backend/servidor e frontend/interface, no caso, deste software, será implementado no backend(API REST) com JavaScript, permitindo todos tipos de requisições HTTP para o FrontEnd.
+Software de código aberto, multiplataforma, que executa códigos JavaScript/TypeScript no Backend/servidor e Frontend/interface, no caso, deste software, será implementado no backend(API REST) com JavaScript, permitindo todos tipos de requisições HTTP para o FrontEnd.
 ### Cloud Firestore
-Banco de dados flexível e escalonável para desenvolvimento focado em dispositivos móveis, Web e servidores a partir do Firebase e do Google Cloud, utilizado como Banco de Dados principal desta aplicação.
+Banco de dados(em cloud) flexível e escalonável para desenvolvimento focado em dispositivos móveis, Web e servidores a partir do Firebase e do Google Cloud, utilizado como Banco de Dados principal desta aplicação.
+### Clound Functions
+É uma solução de computação leve para desenvolvedores. Ele cria funções autônomas e de finalidade única que respondem a eventos do Cloud sem a necessidade de gerenciar um servidor ou um ambiente de execução. Será de extrema importância nesta aplicação para obter as requisições do Frontend para o Backend.
