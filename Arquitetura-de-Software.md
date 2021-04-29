@@ -44,4 +44,4 @@ Software de código aberto, multiplataforma, que executa códigos JavaScript/Typ
 ### Cloud Firestore
 Banco de dados(em cloud) flexível e escalonável para desenvolvimento focado em dispositivos móveis, Web e servidores a partir do Firebase e do Google Cloud, utilizado como Banco de Dados principal desta aplicação.
 ### Cloud Functions
-É uma solução de computação leve para desenvolvedores. Ele cria funções autônomas e de finalidade única que respondem a eventos do Cloud sem a necessidade de gerenciar um servidor ou um ambiente de execução. Será de extrema importância nesta aplicação para obter as requisições do Frontend para o Backend.
+É uma solução de computação leve para desenvolvedores. Ele cria funções autônomas e de finalidade única que respondem a eventos do Cloud sem a necessidade de gerenciar um servidor ou um ambiente de execução. Será de extrema importância nesta aplicação para obter as requisições do Frontend para o Backend, aqui que fica todo código feito em Node.js do Backend.
