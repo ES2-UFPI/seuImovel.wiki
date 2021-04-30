@@ -3,4 +3,5 @@
 > * [Visão Geral](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#vis%C3%A3o-geral)
 > * [Detalhamento dos Módulos](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#detalhamento-dos-m%C3%B3dulos)
 > * [Diagrama de Implantação](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#diagrama-de-implanta%C3%A7%C3%A3o)
+> * [Padrões de Projeto](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#padr%C3%B5es-de-projeto)
 > * [Definição Tecnológica](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#defini%C3%A7%C3%A3o-tecnol%C3%B3gica)
