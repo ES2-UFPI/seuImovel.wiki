@@ -1,7 +1,7 @@
 # Arquitetura de Software
 
 ## Visão Geral
-
+![Visão Geral - Relação](https://imgur.com/2Nw6PEq.png)
 Nessa aplicação utilizaremos a arquitetura de camadas, visto que podemos separar a complexidade do software de forma hierárquica. Com isso teremos 
 3 camadas:
 
