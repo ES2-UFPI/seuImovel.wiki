@@ -29,8 +29,6 @@ Submódulo responsável por receber e enviar requisições para o servidor atrav
 
 ***
 
-***
-
 ## Padrões de Projeto
 
 ### Facade
