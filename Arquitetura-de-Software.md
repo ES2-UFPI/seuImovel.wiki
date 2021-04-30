@@ -19,13 +19,13 @@ Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco d
 ## Detalhamento dos Módulos
 
 ### Aplicação Mobile
-Este é um módulo da camada lógica responsável por permitir a interação do usuário com o sistema para cada interação, realizar uma ou mais requisições para a camada lógica. Esse módulo possui os seguintes submódulos:
+Se trata de um módulo da camada lógica, onde vai ser possível o usuário e o sistema se comunicarem. Esse módulo tem os seguintes submódulos:
 
 ### Interação
-Submódulo responsável pela interação do usuário com as camadas lógicas da aplicação. Neste, o usuário pode enviar ou receber dados diretamente da API Rest.
+Submódulo que se responsabiliza pela interação do usuário com as camadas lógicas da aplicação. O usuário pode enviar ou receber dados diretamente da API Rest.
 
 ### API Rest
-Submódulo responsável por receber e enviar requisições para o servidor através de uma conexão HTTP/HTTPS. Os dados enviados para o servidor são obtidos através do submódulo de Interação e os dados recebidos do servidor são enviados também para o submódulo de Interação, para que ele possa exibi-los ao cliente.
+É nesse submódulo que vai ser possível receber e enviar requisições para o servidos por meio de uma conexão HTTP/HTTPS. Os dados que são enviados para servidor, vem do submódulo de Interação e os dados que são recebidos, são mandados para o submódulo de Interação, fazendo com que o usuário os veja.
 
 ***
 
@@ -35,14 +35,9 @@ Submódulo responsável por receber e enviar requisições para o servidor atrav
 Se trata de uma classe que fornece uma interface simples para um subsistema complexo que contém diversas partes que se movem. Uma fachada pode fornecer funcionalidades limitadas em comparação com trabalhar com os subsistemas diretamente. Contudo, ela se difere em apenas incluir funcionalidades que o cliente se importa.
 
 ### Singleton
-É um padrão de projeto criacional que permite a você garantir que uma classe tenha apenas uma instância, enquanto provê um ponto de acesso global para essa instância.
-
-### API Rest
-Submódulo responsável por receber e enviar requisições para o servidor através de uma conexão HTTP/HTTPS. Os dados enviados para o servidor são obtidos através do submódulo de Interação e os dados recebidos do servidor são enviados também para o submódulo de Interação, para que ele possa exibi-los ao cliente.
+Ele permite criar objetos únicos para os quais há apenas uma instância. Este padrão oferece um ponto de acesso global, assim como uma variável global, porém sem as desvantagens das variáveis globais.
 
 ***
-
-
 
 ## Diagrama de Implantação
 ![Diagrama de Implantação - Explicação](https://imgur.com/X7AxU7z.png)
