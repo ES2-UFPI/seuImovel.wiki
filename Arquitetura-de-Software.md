@@ -29,6 +29,22 @@ Submódulo responsável por receber e enviar requisições para o servidor atrav
 
 ***
 
+***
+
+## Padrões de Projeto
+
+### Facade
+Se trata de uma classe que fornece uma interface simples para um subsistema complexo que contém diversas partes que se movem. Uma fachada pode fornecer funcionalidades limitadas em comparação com trabalhar com os subsistemas diretamente. Contudo, ela se difere em apenas incluir funcionalidades que o cliente se importa.
+
+### Singleton
+É um padrão de projeto criacional que permite a você garantir que uma classe tenha apenas uma instância, enquanto provê um ponto de acesso global para essa instância.
+
+### API Rest
+Submódulo responsável por receber e enviar requisições para o servidor através de uma conexão HTTP/HTTPS. Os dados enviados para o servidor são obtidos através do submódulo de Interação e os dados recebidos do servidor são enviados também para o submódulo de Interação, para que ele possa exibi-los ao cliente.
+
+***
+
+
 
 ## Diagrama de Implantação
 ![Diagrama de Implantação - Explicação](https://imgur.com/X7AxU7z.png)
