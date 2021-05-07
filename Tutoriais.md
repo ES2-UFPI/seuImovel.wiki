@@ -73,10 +73,16 @@ Nessa imagem temos a parte prática da coisa, onde no nosso servidor invocamos o
 
 ### Status
 É uma informação que responde algo sobre a requisição feita pelo usuário. Temos alguns exemplos:
-* 200 - requisição atendida e tudo funcionou como o planejado 
-* 301 - o que você está tentando acessar foi movido permanentemente
-* 401 - erro do lado do cliente ao fazer a requisição
-* 501 - erro do lado do servidor e ele não conseguiu processar a requisição
+* 200 - requisição atendida e tudo funcionou como o planejado.
+* 301 - o que você está tentando acessar foi movido permanentemente.
+* 400 - erro do lado do cliente ao fazer a requisição.
+* 500 - erro do lado do servidor e ele não conseguiu processar a requisição.
+Para mais informações, acesse:  [status_code](https://kinsta.com/pt/blog/lista-codigos-status-http/#:~:text=Isso%20significa%20que%20o%20servidor,n%C3%A3o%20vai%20devolver%20nenhum%20conte%C3%BAdo.)
+### Teste no Insomnia
+
+Nesse passo iremos simular nossa requisição GET, para isto iremos criar uma pasta denominada **TUTORIAL** e nela criamos uma request chamada _LISTAGEM GERAL_
+
+![](https://imgur.com/CfWLPCV)
 
 
 
