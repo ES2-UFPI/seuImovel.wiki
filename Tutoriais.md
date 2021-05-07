@@ -33,7 +33,7 @@
 * Será de extrema importância para testar requisições do tipo GET, POST, PUT e DELETE da api feita com o **Cloud Functions**.  
 * A instalação dessa ferramenta para as Plataformas: Linux, Windows ou Mac é descrita [aqui](https://blog.cod3r.com.br/testes-de-api-rest-com-o-insomnia/).
 
-## Mão na massa
+## 💻 Mão na massa
 * Depois de todas instalações feitas, agora iremos iniciar a parte de codar! 😎
 ### Iniciando um projeto no Firebase
 * Primeiramente precisamos criar um projeto no Firebase e em seguida iniciar o servidor da nossa API Rest(Cloud Functions) e o servidor do banco de dados(Cloud Firestore).
