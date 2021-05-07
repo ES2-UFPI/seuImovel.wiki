@@ -41,4 +41,8 @@
 * Clique aqui e veja o tutorial. <!--Colocar o vídeo tutorial inciando o projeto no firebase-->
 
 ### Criando um Servidor com NodeJS.
+* Crie uma pasta com o nome que quiser
+* Com o botão direito do mouse escolha a opção **Abrir com o Code**
+*Incialmente precisamos instalar o Express - que é um framework que permite gerenciar diferentes verbos do protocolo HTTP*. Para isto, no terminal executaremos o seguinte comando: 
+npm install express 
 
