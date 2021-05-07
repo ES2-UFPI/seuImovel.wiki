@@ -22,3 +22,4 @@
 > > > * [Codificação](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#codifica%C3%A7%C3%A3o)
 > > > * [JSON](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#json)
 > > > * [Status](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#status)
+> > > * [Teste no Insomnia](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#teste-no-insomnia)
