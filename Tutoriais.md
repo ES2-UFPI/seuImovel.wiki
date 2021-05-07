@@ -25,6 +25,6 @@
 ![Node.Js](https://imgur.com/79A9w6i.png)
 * O **Node.Js** pode ser definido como um ambiente de execução **Javascript** server-side, com o Node.js é possível criar aplicações **Javascript** para rodar como uma aplicação standalone em uma máquina, não dependendo de um browser para a execução.
 * O principal motivo de sua adoção é a sua alta capacidade de escala. Além disso, sua arquitetura, flexibilidade e baixo custo, o tornam uma boa escolha para implementação de **Microsserviços** e componentes da arquitetura **Serverless**, por isso usaremos o Node.JS no qual será essencial para a construção da API junto com o **Cloud Functions**, no qual, veremos mais a frente.
-* Para a instalação do **Node.Js** no Linux, Windows e Mac basta entrar neste [link](https://www.treinaweb.com.br/blog/instalacao-do-node-js-windows-mac-e-linux/#:~:text=js%20em%20Windows%2C%20Mac%20e,baixar%20(LTS%20e%20Current).) e seguir passo a passo o tutorial.
+* Para a instalação do **Node.Js** no Linux, Windows ou Mac basta entrar neste [link](https://www.treinaweb.com.br/blog/instalacao-do-node-js-windows-mac-e-linux/#:~:text=js%20em%20Windows%2C%20Mac%20e,baixar%20(LTS%20e%20Current).) e seguir passo a passo o tutorial.
 
 ### Insomnia
