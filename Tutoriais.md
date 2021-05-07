@@ -8,7 +8,7 @@
 
 ***
 # BackEnd
-## Introdução
+## 🧾 Introdução
 ![Cloud Functions](https://miro.medium.com/max/3000/1*LuWPmqmcnANWdwzO4g5EtQ.png)
 * O **Google Cloud Functions** é um ambiente de execução sem servidor para criar e conectar serviços em nuvem. Com o **Cloud Functions**, você escreve funções simples e com uma única finalidade anexadas a eventos emitidos pela infraestrutura em nuvem e pelos serviços. A função é acionada quando um evento em análise é disparado. O código é executado em um ambiente totalmente gerenciado. Não é necessário provisionar uma infraestrutura nem se preocupar com o gerenciamento dos servidores.
 * O **Cloud Functions** pode ser programado usando os ambientes de execução JavaScript, Python 3, Go ou Java no Google Cloud Platform. É possível executar sua função em qualquer Node.js padrão (10 ou 12), Python 3 (3.7 ou 3.8), Go (1.11 ou 1.13) ou Java (11), o que facilita a portabilidade e os testes locais.
@@ -16,18 +16,18 @@
 * No caso deste software usaremos o **Cloud Functions**(progamando com **Node.JS**), que se conectará com o **Cloud Firestore**, como nossa API, para as requisições provindas do FrontEnd.
 
 ***
-## Instalações Necessárias
-### Visual Studio Code - Ambiente de Desenvolvimento Integrado (IDE) ![](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
+## ⚙ Instalações Necessárias
+### ![Visual Studio Code](https://img.shields.io/badge/-333333?style=flat&logo=visual-studio-code&logoColor=007ACC) Visual Studio Code - Ambiente de Desenvolvimento Integrado (IDE)
 ![Visual Studio Code](https://arquivo.devmedia.com.br/REVISTAS/net/imagens/127/3/1.png)
 * O **Visual Studio Code** é um editor de texto multiplataforma disponibilizado pela Microsoft para o desenvolvimento de aplicações web/mobile, com suporte principalmente a **ASP.NET 5** e **Node.js**. Conhecer essa ferramenta é importante para os desenvolvedores que pretendem trabalhar em ambientes multiplataforma, por exemplo, seguindo a tendência de desenvolvimento web/mobile em ambiente Mac e Linux, ao mesmo tempo em que mantém o projeto compatível com Windows. Usaremos esse editor como ambiente de desenvolvimento deste software. Para mais informações sobre como instalar essa IDE clique [aqui](https://www.devmedia.com.br/introducao-ao-visual-studio-code/34418).
 
-### Node.Js
+### ![Node.js](https://img.shields.io/badge/--333333?style=flat&logo=node.js) Node.Js
 ![Node.Js](https://imgur.com/79A9w6i.png)
 * O **Node.Js** pode ser definido como um ambiente de execução **Javascript** server-side, com o Node.js é possível criar aplicações **Javascript** para rodar como uma aplicação standalone em uma máquina, não dependendo de um browser para a execução.
 * O principal motivo de sua adoção é a sua alta capacidade de escala. Além disso, sua arquitetura, flexibilidade e baixo custo, o tornam uma boa escolha para implementação de **Microsserviços** e componentes da arquitetura **Serverless**, por isso usaremos o Node.JS no qual será essencial para a construção da API junto com o **Cloud Functions**, no qual, veremos mais a frente.
 * Para a instalação do **Node.Js** no Linux, Windows ou Mac basta entrar neste [link](https://www.treinaweb.com.br/blog/instalacao-do-node-js-windows-mac-e-linux/#:~:text=js%20em%20Windows%2C%20Mac%20e,baixar%20(LTS%20e%20Current).) e seguir passo a passo o tutorial.
 
-### Insomnia
+### ![Insomnia](https://img.shields.io/badge/--333333?style=flat&logo=insomnia) Insomnia
 ![Insomnia](https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png)
 * O Insomnia é uma das ferramentas mais fantásticas para testar as rotas da nossa API RESTful independente da linguagem.
 * Será de extrema importância para testar requisições do tipo GET, POST, PUT e DELETE da api feita com o **Cloud Functions**.  
