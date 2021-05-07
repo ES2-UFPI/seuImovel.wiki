@@ -17,3 +17,8 @@
 > > * [Mão na massa](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#-m%C3%A3o-na-massa)
 > > > * [Iniciado projeto no Firebase](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#iniciando-projeto-no-firebase)
 > > > * [Criando um servidor com NodeJS](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#criando-um-servidor-com-nodejs)
+> > > * [Execução do código](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#execu%C3%A7%C3%A3o-do-c%C3%B3digo)
+> > > * [Verbos HTTP](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#verbos-http)
+> > > * [Codificação](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#codifica%C3%A7%C3%A3o)
+> > > * [JSON](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#json)
+> > > * [Status](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#status)
