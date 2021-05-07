@@ -38,7 +38,7 @@
 
 ### Iniciando projeto no Firebase
 * Primeiramente precisamos criar um projeto no Firebase e em seguida iniciar o servidor da nossa API Rest(Cloud Functions) e o servidor do banco de dados(Cloud Firestore).
-* Clique aqui e veja o tutorial. <!--Colocar o vídeo tutorial inciando o projeto no firebase-->
+* Clique [aqui](https://drive.google.com/file/d/14elSOahTGWSKFDrM4vm2hJoVJf1oOrb-/view?usp=sharing) e veja o tutorial.
 
 ### Criando um Servidor com NodeJS.
 * Crie uma pasta com o nome que quiser, ex: _aprendendo_nodejs_
