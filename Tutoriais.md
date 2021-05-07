@@ -43,9 +43,12 @@
 ### Criando um Servidor com NodeJS.
 * Crie uma pasta com o nome que quiser, ex: _aprendendo_nodejs_
 * Com o botão direito do mouse escolha a opção **Abrir com o Code**
-* Instalar o **Expres** - que é um framework que permite gerenciar diferentes verbos do protocolo HTTP. 
-  Para isto, no terminal do Vscode (Ctrl + ") e execute o seguinte comando: 
-       npm install express --save
+* Instalar o **Express** - que é um framework que permite gerenciar diferentes verbos do protocolo HTTP. 
+  Para isto, no terminal do Vscode `Ctrl + "` execute o seguinte comando: 
+  `npm install express --save`
+Será instalado todas as dependências e módulos necessários para conseguirmos criar um servidor.
+Crie um arquivo chamado **_server.js_** ou qualquer outro preferir. E nele faremos a importação do express, como na imagem abaixo: 
+![](https://imgur.com/tmPwq5G.png)
   
 
 
