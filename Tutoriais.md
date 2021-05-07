@@ -123,6 +123,14 @@ Assim como no GET para filtragem iremos passar um id na rota para especificar um
 
 ![](https://imgur.com/4Fbjdag.png)
 
+**DELETE**
+
+Aqui também passamos um parâmetro na rota e executamos a exclusão de um registro. 
+
+![](https://imgur.com/J5RBSIg.png)
+
+![](https://imgur.com/ZytMysG.png)
+
 
 
 
