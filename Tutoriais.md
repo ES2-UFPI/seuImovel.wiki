@@ -28,3 +28,7 @@
 * Para a instalação do **Node.Js** no Linux, Windows ou Mac basta entrar neste [link](https://www.treinaweb.com.br/blog/instalacao-do-node-js-windows-mac-e-linux/#:~:text=js%20em%20Windows%2C%20Mac%20e,baixar%20(LTS%20e%20Current).) e seguir passo a passo o tutorial.
 
 ### Insomnia
+![Insomnia](https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png)
+* O Insomnia é uma das ferramentas mais fantásticas para testar as rotas da nossa API RESTful independente da linguagem.
+* Será de extrema importante para testar requisições do tipo GET, POST, PUT e DELETE da api feita com o **Cloud Functions**.  
+* A instalação dessa ferramenta para as Plataformas: Linux, Windows ou Mac é descrita [aqui](https://blog.cod3r.com.br/testes-de-api-rest-com-o-insomnia/).
