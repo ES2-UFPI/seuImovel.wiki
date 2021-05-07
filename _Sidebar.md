@@ -10,3 +10,4 @@
 > * [BackEnd](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#backend)
 > > * [Introdução](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#introdu%C3%A7%C3%A3o)
 > > * [Instalações Necessárias](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#instala%C3%A7%C3%B5es-necess%C3%A1rias)
+> > > * [Visual Studio Code](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#visual-studio-code---ambiente-de-desenvolvimento-integrado-ide)
