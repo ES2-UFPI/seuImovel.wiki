@@ -84,6 +84,7 @@ Nessa imagem temos a parte prática da coisa, onde no nosso servidor invocamos o
 * 301 - o que você está tentando acessar foi movido permanentemente.
 * 400 - erro do lado do cliente ao fazer a requisição.
 * 500 - erro do lado do servidor e ele não conseguiu processar a requisição.
+
 Para mais informações, acesse:  [status_code](https://kinsta.com/pt/blog/lista-codigos-status-http/#:~:text=Isso%20significa%20que%20o%20servidor,n%C3%A3o%20vai%20devolver%20nenhum%20conte%C3%BAdo.)
 ### Teste no Insomnia
 
@@ -110,7 +111,7 @@ Criamos outra request denominada Pesquisar registro e observe a seguinte diferen
 
 `http://localhost:8080/2`
 
-![](https://imgur.com/N8DBg6I.png)
+![](https://imgur.com/HPCVuni.png)
 
 
 
