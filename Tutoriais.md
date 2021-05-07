@@ -48,7 +48,9 @@
 `npm install express --save`
 Será instalado todas as dependências e módulos necessários para conseguirmos criar um servidor.
 Crie um arquivo chamado **_server.js_** ou qualquer outro preferir. E nele faremos a importação do express, como na imagem abaixo. Em seguida, precisamos criar o servidor em si e fazer ele ficar ouvindo alguma porta específica, no nosso exemplo utilizaremos a _porta = 8080_ dentro do método **listen** e uma função que será executada quando o servidor estiver funcionando que conterá apenas uma mensagem informando sua porta. 
+
 ![](https://imgur.com/1Wfr2jj.png)
+
 ### Execução do código
 * No terminal do Vscode, execute o comando: `node server.js`
 
