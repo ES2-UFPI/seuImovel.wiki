@@ -17,7 +17,7 @@
 
 ***
 ## Instalações Necessárias
-### Visual Studio Code - Ambiente de Desenvolvimento Integrado (IDE)
+### Visual Studio Code - Ambiente de Desenvolvimento Integrado (IDE) ![](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
 ![Visual Studio Code](https://arquivo.devmedia.com.br/REVISTAS/net/imagens/127/3/1.png)
 * O **Visual Studio Code** é um editor de texto multiplataforma disponibilizado pela Microsoft para o desenvolvimento de aplicações web/mobile, com suporte principalmente a **ASP.NET 5** e **Node.js**. Conhecer essa ferramenta é importante para os desenvolvedores que pretendem trabalhar em ambientes multiplataforma, por exemplo, seguindo a tendência de desenvolvimento web/mobile em ambiente Mac e Linux, ao mesmo tempo em que mantém o projeto compatível com Windows. Usaremos esse editor como ambiente de desenvolvimento deste software. Para mais informações sobre como instalar essa IDE clique [aqui](https://www.devmedia.com.br/introducao-ao-visual-studio-code/34418).
 
@@ -30,5 +30,12 @@
 ### Insomnia
 ![Insomnia](https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png)
 * O Insomnia é uma das ferramentas mais fantásticas para testar as rotas da nossa API RESTful independente da linguagem.
-* Será de extrema importante para testar requisições do tipo GET, POST, PUT e DELETE da api feita com o **Cloud Functions**.  
+* Será de extrema importância para testar requisições do tipo GET, POST, PUT e DELETE da api feita com o **Cloud Functions**.  
 * A instalação dessa ferramenta para as Plataformas: Linux, Windows ou Mac é descrita [aqui](https://blog.cod3r.com.br/testes-de-api-rest-com-o-insomnia/).
+
+## Mão na massa
+* Depois de todas instalações feitas, agora iremos iniciar a parte de codar! 😎
+### Iniciando um projeto no Firebase
+* Primeiramente precisamos criar um projeto no Firebase e em seguida iniciar o servidor da nossa API Rest(Cloud Functions) e o servidor do banco de dados(Cloud Firestore).
+* Clique aqui e veja o tutorial. <!--Colocar o vídeo tutorial inciando o projeto no firebase-->
+
