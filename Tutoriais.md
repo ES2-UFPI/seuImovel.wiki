@@ -49,7 +49,23 @@
 Será instalado todas as dependências e módulos necessários para conseguirmos criar um servidor.
 Crie um arquivo chamado **_server.js_** ou qualquer outro preferir. E nele faremos a importação do express, como na imagem abaixo. Em seguida, precisamos criar o servidor em si e fazer ele ficar ouvindo alguma porta específica, no nosso exemplo utilizaremos a _porta = 8080_ dentro do método **listen** e uma função que será executada quando o servidor estiver funcionando que conterá apenas uma mensagem informando sua porta. 
 ![](https://imgur.com/1Wfr2jj.png)
-  
+### Execução do código
+* No terminal do Vscode, execute o comando: `node server.js`
+
+![](https://imgur.com/7I8scSo.png)
+
+### Verbos HTTP
+Basicamente nossa aplicação contém um endereço url e os verbos indicam a *ação* que está sendo requisitada pelo usuário. Elas podem ser: **_GET,POST,PUT,DELETE_**. 
+* GET - quando queremos listar um único registro ou vários, depende se vai existir ou não parâmetro na url
+* POST - quando queremos criar algo.
+* PUT -  está relacionado a atualização de um registro. 
+* DELETE - indica que queremos remover um registro. 
+
+### Codificação
+![](https://imgur.com/ork4WXs.png)
+Nessa imagem temos a parte prática da coisa, onde no nosso servidor invocamos o método GET e especificamos a rota na raiz da nossa url. Dentro da função que especifica um verbo do http, passamos uma função que será executada ao ser de fato efetivada aquela requisição. Ela possui dois parâmetros: req e res, onde ambos se relacionam respectivamente com a requisição feita pelo o usuário e a resposta que o servidor retornará. 
+
+
 
 
 
