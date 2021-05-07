@@ -14,4 +14,4 @@
 > > > * [Visual Studio Code](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#-visual-studio-code---ambiente-de-desenvolvimento-integrado-ide)
 > > > * [Node.js](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#-nodejs)
 > > > * [Insomnia](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#-insomnia)
-> > [Mão na massa](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#-m%C3%A3o-na-massa)
+> > * [Mão na massa](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#-m%C3%A3o-na-massa)
