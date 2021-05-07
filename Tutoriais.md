@@ -108,8 +108,9 @@ Ao invés de buscarmos todos os itens, podemos está procurando apenas um regist
 
 Criamos outra request denominada Pesquisar registro e observe a seguinte diferença na rota:
 
-`http://localhost:8080/**2**`
+`http://localhost:8080/2`
 
+![](https://imgur.com/N8DBg6I.png)
 
 
 
