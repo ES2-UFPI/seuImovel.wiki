@@ -52,7 +52,14 @@ Crie um arquivo chamado **_server.js_** ou qualquer outro preferir. E nele farem
 ![](https://imgur.com/1Wfr2jj.png)
 
 ### Execução do código
-* No terminal do Vscode, execute o comando: `node server.js`
+* No terminal do Vscode, execute o comando: 
+
+`node server.js`
+
+Para pará-lo:
+
+`Ctrl + c`
+**Sempre que alterar algo no código _pare e execute de novo_**
 
 ![](https://imgur.com/7I8scSo.png)
 
@@ -85,6 +92,15 @@ Nesse passo iremos simular nossa requisição GET, para isto iremos criar uma pa
 ![](https://imgur.com/CfWLPCV.png)
 
 * Observe que colocamos o **verbo** e a **url**, como é um servidor local utilizamos o localhost na porta especificada em código. 
+O passo final é só clicar em send e aguardar a resposta do nosso servidor. 
+**Ps: _Lembre-se de executar o servidor de novo_**
+
+![](https://imgur.com/aEhgXpK.png)
+
+### Outros Métodos
+
+**GET - filtrar**
+Ao invés d
 
 
 
