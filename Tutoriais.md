@@ -63,6 +63,7 @@ Basicamente nossa aplicação contém um endereço url e os verbos indicam a *a�
 
 ### Codificação
 ![](https://imgur.com/ork4WXs.png)
+
 Nessa imagem temos a parte prática da coisa, onde no nosso servidor invocamos o método GET e especificamos a rota na raiz da nossa url. Dentro da função que especifica um verbo do http, passamos uma função que será executada ao ser de fato efetivada aquela requisição. Ela possui dois parâmetros: req e res, onde ambos se relacionam respectivamente com a requisição feita pelo o usuário e a resposta que o servidor retornará. 
 
 
