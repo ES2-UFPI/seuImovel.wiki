@@ -17,6 +17,6 @@
 
 ***
 ## Instalações Necessárias
-### Ambiente de Desenvolvimento Integrado (IDE) - Visual Studio Code
+### Ambiente de Desenvolvimento Integrado (IDE) - **Visual Studio Code**
 ![Visual Studio Code](https://arquivo.devmedia.com.br/REVISTAS/net/imagens/127/3/1.png)
-* O Visual Studio Code é um editor de texto multiplataforma disponibilizado pela Microsoft para o desenvolvimento de aplicações web/mobile, com suporte principalmente a ASP.NET 5 e Node.js. Conhecer essa ferramenta é importante para os desenvolvedores que pretendem trabalhar em ambientes multiplataforma, por exemplo, seguindo a tendência de desenvolvimento web/mobile em ambiente Mac e Linux, ao mesmo tempo em que mantém o projeto compatível com Windows. Usaremos esse editor como ambiente de desenvolvimento deste software. Para mais informações sobre como instalar essa IDE clique [aqui](https://www.devmedia.com.br/introducao-ao-visual-studio-code/34418).
+* O **Visual Studio Code** é um editor de texto multiplataforma disponibilizado pela Microsoft para o desenvolvimento de aplicações web/mobile, com suporte principalmente a ASP.NET 5 e Node.js. Conhecer essa ferramenta é importante para os desenvolvedores que pretendem trabalhar em ambientes multiplataforma, por exemplo, seguindo a tendência de desenvolvimento web/mobile em ambiente Mac e Linux, ao mesmo tempo em que mantém o projeto compatível com Windows. Usaremos esse editor como ambiente de desenvolvimento deste software. Para mais informações sobre como instalar essa IDE clique [aqui](https://www.devmedia.com.br/introducao-ao-visual-studio-code/34418).
