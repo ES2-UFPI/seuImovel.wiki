@@ -82,7 +82,9 @@ Para mais informações, acesse:  [status_code](https://kinsta.com/pt/blog/lista
 
 Nesse passo iremos simular nossa requisição GET, para isto iremos criar uma pasta denominada **TUTORIAL** e nela criamos uma request chamada _LISTAGEM GERAL_
 
-![](https://imgur.com/CfWLPCV)
+![](https://imgur.com/CfWLPCV.png)
+
+* Observe que colocamos o **verbo** e a **url**, como é um servidor local utilizamos o localhost na porta especificada em código. 
 
 
 
