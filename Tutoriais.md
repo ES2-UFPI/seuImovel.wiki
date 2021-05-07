@@ -66,7 +66,17 @@ Basicamente nossa aplicação contém um endereço url e os verbos indicam a *a�
 ### Codificação
 ![](https://imgur.com/ork4WXs.png)
 
-Nessa imagem temos a parte prática da coisa, onde no nosso servidor invocamos o método GET e especificamos a rota na raiz da nossa url. Dentro da função que especifica um verbo do http, passamos uma função que será executada ao ser de fato efetivada aquela requisição. Ela possui dois parâmetros: req e res, onde ambos se relacionam respectivamente com a requisição feita pelo o usuário e a resposta que o servidor retornará. 
+Nessa imagem temos a parte prática da coisa, onde no nosso servidor invocamos o método GET e especificamos a rota na raiz da nossa url. Dentro da função que especifica um verbo do http, passamos uma função que será executada ao ser de fato efetivada aquela requisição. Ela possui dois parâmetros: req e res, onde ambos se relacionam respectivamente com a requisição feita pelo o usuário e a resposta que o servidor retornará. No caso nosso servidor retornará um JSON com uma mensagem informando a ação selecionada e um status code 200 informando que tudo deu certo. 
+
+### JSON
+É uma representação de dados para troca de informação entre sistemas, assim como o XML. 
+
+### Status
+É uma informação que responde algo sobre a requisição feita pelo usuário. Temos alguns exemplos:
+* 200 - requisição atendida e tudo funcionou como o planejado 
+* 301 - o que você está tentando acessar foi movido permanentemente
+* 401 - erro do lado do cliente ao fazer a requisição
+* 501 - erro do lado do servidor e ele não conseguiu processar a requisição
 
 
 
