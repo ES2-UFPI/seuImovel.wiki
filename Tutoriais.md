@@ -100,7 +100,7 @@ O passo final é só clicar em send e aguardar a resposta do nosso servidor.
 
 ### Outros Métodos
 
-**GET - filtrar**
+**GET - Filtrar**
 Ao invés de buscarmos todos os itens, podemos está procurando apenas um registro específico. Logo, devemos passar algum parâmetro na nossa url e utilizar o mesmo método. Para pegar o dado passado na url, utilizamos o _req.params_ e dela tiramos o id e o colocamos na resposta do servidor para simularmos uma pesquisa. 
 
 ![](https://imgur.com/C4tJ3eE.png)
@@ -109,9 +109,21 @@ Ao invés de buscarmos todos os itens, podemos está procurando apenas um regist
 
 Criamos outra request denominada Pesquisar registro e observe a seguinte diferença na rota:
 
-`http://localhost:8080/2`
+`http://localhost:8080/1`
 
 ![](https://imgur.com/HPCVuni.png)
+
+**PUT - Atualizar**
+
+Assim como no GET para filtragem iremos passar um id na rota para especificar um item que queremos atualizar. 
+
+![](https://imgur.com/ppwnbDg.png)
+
+`http://localhost:8080/10`
+
+![](https://imgur.com/4Fbjdag.png)
+
+
 
 
 
