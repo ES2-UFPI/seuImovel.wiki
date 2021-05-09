@@ -49,9 +49,10 @@
 
  `npm install express --save`
  
- Será instalado todas as dependências e módulos necessários para conseguirmos criar um servidor.
- Crie um arquivo chamado **_server.js_** ou qualquer outro preferir. E nele faremos a importação do express, como na imagem abaixo.  função que será executada quando o servidor estiver funcionando que conterá apenas uma mensagem informando sua porta. 
+ Será instalado todas as dependências e módulos necessários para conseguirmos criar um servidor. Na pasta **functions** localize o arquivo **_index.js_**
+ E nele faremos a importação do express, como na imagem abaixo. 
 
+![](https://imgur.com/Jel0ekt.png)
 
  Criado o projeto no firebase, siga o passo a passo do documento neste link para preparar o servidor:
 
