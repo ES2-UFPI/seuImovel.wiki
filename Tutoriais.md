@@ -160,6 +160,15 @@ Ao fazermos a requisição recebemos o objeto que foi enviado no body e mostramo
 ![](https://imgur.com/VLHIYgx.png)
 
 
+### Execução no Servidor remoto 
+
+Execute o código abaixo para cadastrar suas rotas:
+`firebase deploy --only functions `
+
+Após isto, vá no seu projeto do firebase. Mais precisamente em cloud functions e você verá a execução e nele terá um link que você pode colar no insomnia e testar como fizemos anteriormente. 
+
+![](https://imgur.com/Yp2VWaT.png)
+
 
 
 
