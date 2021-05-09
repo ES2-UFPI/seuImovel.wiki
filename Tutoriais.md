@@ -111,7 +111,7 @@ O passo final é só clicar em send e aguardar a resposta do nosso servidor.
 **GET - Filtrar**
 Ao invés de buscarmos todos os itens, podemos está procurando apenas um registro específico. Logo, devemos passar algum parâmetro na nossa url e utilizar o mesmo método. Para pegar o dado passado na url, utilizamos o _req.params_ e dela tiramos o id e o colocamos na resposta do servidor para simularmos uma pesquisa. 
 
-![](https://imgur.com/C4tJ3eE)
+![](https://imgur.com/C4tJ3eE.png)
 
 **No insomnia:**
 
