@@ -48,18 +48,20 @@
   Para isto, no terminal do Vscode `Ctrl + "` execute o seguinte comando:
 
  `npm install express --save`
- 
- Será instalado todas as dependências e módulos necessários para conseguirmos criar um servidor. Na pasta **functions** localize o arquivo **_index.js_**
- E nele faremos a importação do express, como na imagem abaixo. 
-
-![](https://imgur.com/Jel0ekt.png)
 
  Criado o projeto no firebase, siga o passo a passo do documento neste link para preparar o servidor:
 
  [cloud_functions_preparacao](https://drive.google.com/file/d/1mVDsRU22wO5aoGECV76bhC7cpd0R48k3/view?usp=sharing)
 
  Será instalado todas as dependências e módulos necessários para conseguirmos utilizar o servidor do firebase.
- Para fins didáticos utilizaremos a opção de servidor local para não ficarmos fazendo deploy de cada rota criada. 
+ Para fins didáticos utilizaremos a opção de **servidor local** para não ficarmos fazendo deploy de cada rota criada, pois o processo é um pouco demorado. E é melhor implementarmos e realizar os testes no local para não haver consumo de requisições, já que é um serviço pago depois de número limite. 
+ 
+ Na pasta **functions** localize o arquivo **_index.js_**
+ E nele faremos a importação do express, como na imagem abaixo. 
+
+![](https://imgur.com/n2fooUB.png)
+
+
 
 
 
