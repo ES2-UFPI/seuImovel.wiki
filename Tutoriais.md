@@ -127,9 +127,9 @@ Assim como no GET para filtragem iremos passar um id na rota para especificar um
 
 ![](https://imgur.com/ppwnbDg.png)
 
-`http://localhost:8080/10`
+`http://localhost:5000/seuimovel-2b042/us-central1/api/10`
 
-![](https://imgur.com/4Fbjdag.png)
+![](https://imgur.com/gbStXpa.png)
 
 **DELETE**
 
@@ -137,7 +137,7 @@ Aqui também passamos um parâmetro na rota e executamos a exclusão de um regis
 
 ![](https://imgur.com/J5RBSIg.png)
 
-![](https://imgur.com/ZytMysG.png)
+![](https://imgur.com/ZTCb541.png)
 
 
 
