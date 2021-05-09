@@ -69,7 +69,7 @@ Basicamente nossa aplicação contém um endereço url e os verbos indicam a *a�
 * DELETE - indica que queremos remover um registro. 
 
 ### Codificação
-![](https://imgur.com/n2fooUB.png)
+![](https://imgur.com/Acs7kOt.png)
 
 Nessa imagem temos a parte prática da coisa, onde no nosso servidor invocamos o método GET e especificamos a rota na raiz da nossa url. Dentro da função que especifica um verbo do http, passamos uma função que será executada ao ser de fato efetivada aquela requisição. Ela possui dois parâmetros: req e res, onde ambos se relacionam respectivamente com a requisição feita pelo o usuário e a resposta que o servidor retornará. No caso nosso servidor retornará um JSON com uma mensagem informando a ação selecionada e um status code 200 informando que tudo deu certo. 
 
