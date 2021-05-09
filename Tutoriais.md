@@ -43,24 +43,15 @@
 ### Criando um Servidor com NodeJS.
 * Crie uma pasta com o nome que quiser, ex: _aprendendo_nodejs_
 * Com o botão direito do mouse escolha a opção **Abrir com o Code**
+
  Criado o projeto no firebase, siga o passo a passo do documento neste link para preparar o servidor:
+
  [cloud_functions_preparacao](https://drive.google.com/file/d/1mVDsRU22wO5aoGECV76bhC7cpd0R48k3/view?usp=sharing)
+
  Será instalado todas as dependências e módulos necessários para conseguirmos utilizar o servidor do firebase.
- 
  Para fins didáticos utilizaremos a opção de servidor local para não ficarmos fazendo deploy de cada rota criada. 
 
 
-### Execução do código
-* No terminal do Vscode, execute o comando: 
-
-`node server.js`
-
-Para pará-lo:
-
-`Ctrl + c`
-**Sempre que alterar algo no código _pare e execute de novo_**
-
-![](https://imgur.com/7I8scSo.png)
 
 ### Verbos HTTP
 Basicamente nossa aplicação contém um endereço url e os verbos indicam a *ação* que está sendo requisitada pelo usuário. Elas podem ser: **_GET,POST,PUT,DELETE_**. 
