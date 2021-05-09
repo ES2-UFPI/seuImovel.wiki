@@ -146,11 +146,12 @@ Mas antes disso precisamos configurar nosso servidor para poder compreender obje
 
 ![](https://imgur.com/sV3eY6V.png)
 
-Agora só precisamos cria uma rota com o método post para receber as informações. 
+Agora só precisamos criar uma rota com o método post para receber as informações. Na imagem abaixo eu utilizei o spread operator do Javascript, onde eu 
+retiro do objeto de req.body somente os atributos com o mesmo nome dos itens entre chaves.  
 
 ![](https://imgur.com/OThhN3g.png)
 
-No Insomnia eu criei a seguinte requisição: 
+No Insomnia eu criei a seguinte requisição e adicionei o corpo no formato JSON e passei o objeto: 
 
 ![](https://imgur.com/4pSIKAU.png)
 
