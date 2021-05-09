@@ -139,6 +139,25 @@ Aqui também passamos um parâmetro na rota e executamos a exclusão de um regis
 
 ![](https://imgur.com/ZTCb541.png)
 
+### Post
+
+Este verbo é responsável pela criação de algo. Nele enviaremos os dados para criar no corpo da requisição por meio de JSON. 
+Mas antes disso precisamos configurar nosso servidor para poder compreender objetos em JSON. É só colocar as seguintes linhas de código a mais:
+
+![](https://imgur.com/sV3eY6V.png)
+
+Agora só precisamos cria uma rota com o método post para receber as informações. 
+
+![](https://imgur.com/OThhN3g.png)
+
+No Insomnia eu criei a seguinte requisição: 
+
+![](https://imgur.com/4pSIKAU.png)
+
+Ao fazermos a requisição recebemos o objeto que foi enviado no body e mostramos como resposta:
+
+![](https://imgur.com/VLHIYgx.png)
+
 
 
 
