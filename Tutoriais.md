@@ -43,13 +43,12 @@
 ### Criando um Servidor com NodeJS.
 * Crie uma pasta com o nome que quiser, ex: _aprendendo_nodejs_
 * Com o botão direito do mouse escolha a opção **Abrir com o Code**
-* Instalar o **Express** - que é um framework que permite gerenciar diferentes verbos do protocolo HTTP. 
-  Para isto, no terminal do Vscode `Ctrl + "` execute o seguinte comando:
-`npm install express --save`
-Será instalado todas as dependências e módulos necessários para conseguirmos criar um servidor.
-Crie um arquivo chamado **_server.js_** ou qualquer outro preferir. E nele faremos a importação do express, como na imagem abaixo. Em seguida, precisamos criar o servidor em si e fazer ele ficar ouvindo alguma porta específica, no nosso exemplo utilizaremos a _porta = 8080_ dentro do método **listen** e uma função que será executada quando o servidor estiver funcionando que conterá apenas uma mensagem informando sua porta. 
+ Criado o projeto no firebase, siga o passo a passo do documento neste link para preparar o servidor:
+ [cloud_functions_preparacao](https://drive.google.com/file/d/1mVDsRU22wO5aoGECV76bhC7cpd0R48k3/view?usp=sharing)
+ Será instalado todas as dependências e módulos necessários para conseguirmos utilizar o servidor do firebase.
+ 
+ Para fins didáticos utilizaremos a opção de servidor local para não ficarmos fazendo deploy de cada rota criada. 
 
-![](https://imgur.com/1Wfr2jj.png)
 
 ### Execução do código
 * No terminal do Vscode, execute o comando: 
