@@ -41,7 +41,7 @@
 * Clique [aqui](https://drive.google.com/file/d/14elSOahTGWSKFDrM4vm2hJoVJf1oOrb-/view?usp=sharing) e veja o tutorial.
 
 ### Criando um Servidor com NodeJS.
-Link do Tutorial para preparação da Cloud Functions:
+Link do **vídeo** com um Tutorial para preparação da Cloud Functions:
 
 [Como utilizar o Cloud Functions do Firebase](https://www.youtube.com/watch?v=7Iiy4-dSwTM)
 
@@ -53,7 +53,7 @@ Link do Tutorial para preparação da Cloud Functions:
 
  `npm install express --save`
 
- Criado o projeto no firebase, siga o passo a passo do documento neste link para preparar o servidor:
+ Criado o projeto no firebase, siga o passo a passo do _**documento**_ neste link para preparar o servidor:
 
  [cloud_functions_preparacao](https://drive.google.com/file/d/1mVDsRU22wO5aoGECV76bhC7cpd0R48k3/view?usp=sharing)
 
