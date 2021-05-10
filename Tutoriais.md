@@ -100,7 +100,7 @@ Ao executarmos será disponibilizado um link para abrirmos como servidor local.
 Para mais informações, acesse:  [status_code](https://kinsta.com/pt/blog/lista-codigos-status-http/#:~:text=Isso%20significa%20que%20o%20servidor,n%C3%A3o%20vai%20devolver%20nenhum%20conte%C3%BAdo.)
 ### Teste no Insomnia
 
-Nesse passo iremos simular nossa requisição GET, para isto iremos criar uma pasta denominada **TUTORIAL** e nela criamos uma request chamada _LISTAGEM GERAL_
+Nesse passo iremos simular nossa requisição GET, para isto iremos criar uma pasta denominada **TUTORIAL** e nela criamos uma request chamada _LISTAGEM GERAL_ . Veja um _**tutorial em vídeo**_ [https://www.youtube.com/watch?v=2WWwQ3Doq2c](primeiras_rotas_cloud)
 
 ![](https://imgur.com/8fqGjxP.png)
 
