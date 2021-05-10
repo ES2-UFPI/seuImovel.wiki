@@ -235,7 +235,7 @@ const database = admin.firestore()
 module.exports = database
 ```
 
-> functions/src/controllers/userControllers
+> functions/src/controllers/userControllers.js
 ```javascript
 const db = require('../database/db')
 
