@@ -43,7 +43,7 @@
 ### Criando um Servidor com NodeJS.
 Link do Tutorial para preparação da Cloud Functions:
 
-[https://www.youtube.com/watch?v=7Iiy4-dSwTM](preparando_projeto_cloud)
+[Como utilizar o Cloud Functions do Firebase](https://www.youtube.com/watch?v=7Iiy4-dSwTM)
 
 * Crie uma pasta com o nome que quiser, ex: _aprendendo_nodejs_
 * Com o botão direito do mouse escolha a opção **Abrir com o Code**
