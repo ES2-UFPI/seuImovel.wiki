@@ -185,7 +185,7 @@ Após isto, vá no seu projeto do firebase. Mais precisamente em cloud functions
 
 Visto todos tópicos anteriores, os principais elementos que precisaremos criar agora, são:
 
-* As **Routes**, para encaminhar os pedidos suportados (e qualquer informação codificada em URLs de pedidos) para as funções de controlador apropriadas.
+* As **Routes**, para encaminhar os pedidos suportados (e qualquer informação codificada em URLs de pedidos) para as funções de controller apropriadas.
 * O **Controller**(para cada tabela do **Database**), no qual,  vai conter toda a lógica da rota que foi passada.
 * **Cloud Firestore(Database)** que é servidor onde ficam todos os dados do software, logo precisamos criar uma conexão com o mesmo para depois usar esses dados dentro de cada **Controller** criado que necessitar de alguma informação com o **Database**.
 * Clique neste [link](https://drive.google.com/file/d/1KFBQsAmOF5-tnbNE6PFBAJpdlEcddRoP/view?usp=sharing) e veja o tutorial em vídeo passo a passo desta estrutura essencial.
