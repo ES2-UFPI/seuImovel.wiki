@@ -183,7 +183,7 @@ Após isto, vá no seu projeto do firebase. Mais precisamente em cloud functions
 ### Routes, Controllers e Cloud Firestore(Database)
 ![Estrutra da API ](https://imgur.com/7ZxsD9V.png)
 
-Visto todos tópicos anteriores, as principais coisas que precisaremos agora criar são:
+Visto todos tópicos anteriores, os principais elementos que precisaremos criar agora, são:
 
 * As **Routes**, para encaminhar os pedidos suportados (e qualquer informação codificada em URLs de pedidos) para as funções de controlador apropriadas.
 * O **Controller**(para cada tabela do **Database**), no qual,  vai conter toda a lógica da rota que foi passada.
