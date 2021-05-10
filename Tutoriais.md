@@ -189,11 +189,83 @@ Visto todos tópicos anteriores, as principais coisas que precisaremos agora cri
 * O **Controller**(para cada tabela do **Database**), no qual,  vai conter toda a lógica da rota que foi passada.
 * **Cloud Firestore(Database)** que é servidor onde ficam todos os dados do software, logo precisamos criar uma conexão com o mesmo para depois usar esses dados dentro de cada **Controller** criado que necessitar de alguma informação com o **Database**.
 * Clique neste [link](https://drive.google.com/file/d/1KFBQsAmOF5-tnbNE6PFBAJpdlEcddRoP/view?usp=sharing) e veja o tutorial em vídeo passo a passo desta estrutura essencial.
-* Routes
-> `const express = require('express')`
-> `const routes = express.Router()`
-> `const usersController = require('./controllers/usersControllers')`
-> `routes.get('/listaUsuarios',usersController.index)`
-> `module.exports = routes`
+
+* Segue abaixo os arquivos utilizados no tutorial
+
+> functions/index.js
+```javascript
+const functions = require('firebase-functions')
+
+const express = require('express')
+
+const routes = require('./src/routes')
+
+const app = express()
+
+app.use(express.json())
+
+app.use(routes)
+
+exports.api = functions.https.onRequest(app)
+```
+
+> functions/src/routes.js
+```javascript
+const express = require('express')
+
+const routes = express.Router()
+
+const usersController = require('./controllers/usersControllers')
+
+routes.get('/listaUsuarios',usersController.index)
+
+module.exports = routes
+```
+
+> functions/src/database/db.js
+```javascript
+const admin = require('firebase-admin')
+
+const functions = require('firebase-functions')
+
+admin.initializeApp(functions.config().firebase)
+
+const database = admin.firestore()
+
+module.exports = database
+```
+
+> functions/src/controllers/userControllers
+```javascript
+const db = require('../database/db')
+
+module.exports = {
+
+async index(request, response){
+    const docRef = db.collection('users')
+    let usuarios = []
+
+    await docRef.get()
+    .then((snapshot=>{
+        snapshot.forEach(doc =>{
+            usuarios.push({
+                name : doc.data().name,
+                age : doc.data().idade
+
+            })
+        })
+        response.json(usuarios)
+
+    }))
+    .catch(()=>{
+        response.status(404).send()
+    })
+}
+
+}
+
+```
+
+
 
 
