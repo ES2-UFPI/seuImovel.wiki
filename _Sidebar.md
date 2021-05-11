@@ -1,6 +1,6 @@
 # Sumário 
 * [Home](https://github.com/ES2-UFPI/seuImovel/wiki)
-[Especificação dos Requisitos de Software](https://docs.google.com/document/d/1mqKlyNwd16YG5vKf3XAnkfEMasnJA3ng/edit)
+* [Especificação dos Requisitos de Software](https://docs.google.com/document/d/1mqKlyNwd16YG5vKf3XAnkfEMasnJA3ng/edit)
 * [Arquitetura de Software](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software)
 > * [Visão Geral](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#vis%C3%A3o-geral)
 > * [Detalhamento dos Módulos](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#detalhamento-dos-m%C3%B3dulos)
