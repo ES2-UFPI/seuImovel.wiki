@@ -1,5 +1,6 @@
 # Sumário 
 * [Home](https://github.com/ES2-UFPI/seuImovel/wiki)
+[Especificação dos Requisitos de Software](https://docs.google.com/document/d/1mqKlyNwd16YG5vKf3XAnkfEMasnJA3ng/edit)
 * [Arquitetura de Software](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software)
 > * [Visão Geral](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#vis%C3%A3o-geral)
 > * [Detalhamento dos Módulos](https://github.com/ES2-UFPI/seuImovel/wiki/Arquitetura-de-Software#detalhamento-dos-m%C3%B3dulos)
@@ -25,3 +26,4 @@
 > > > * [Teste no Insomnia](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#teste-no-insomnia)
 > > > * [Execução no Servidor remoto](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#execu%C3%A7%C3%A3o-no-servidor-remoto)
 > > > * [Routes, Controllers e Cloud Firestore (Database)](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#routes-controllers-e-cloud-firestoredatabase)
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1NhiM8laT1olC1gZ6pUKo9VX2LQYvgIa0iOYbUH3rRXo/edit?usp=sharing)
