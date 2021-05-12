@@ -1,8 +1,4 @@
 # FrontEnd
-
-# Componentes
-* Uma das características mais importantes do react
-
 # React Hooks
 * Um dos principais Conceitos do react moderno é o conceito de Hooks. Hooks são funções que nos permitem fazer a ligação entre os recursos de state dentro de seu ciclo de vida apartir de componentes funcionais. O react conta com uma série de hooks internos nativos, porém também podemos criar nossos próprios hooks.
 
