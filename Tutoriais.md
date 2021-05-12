@@ -1,7 +1,8 @@
 # FrontEnd
 # React-Native e Expo
-* O React Native é um framework em JavaScript voltado para desenvolvimento de aplicações Mobile Nativas. O principal conceito do React-Native se trata da utilização de **componentes** para a construção de interfaces baseadas em React para renderizar aplicações para Android/iOS nativamente.
+* O React Native é um framework em JavaScript voltado para desenvolvimento de aplicações Mobile Nativas. O principal conceito do React-Native se trata da utilização de **componentes** para a construção de interfaces baseadas em React para renderizar aplicações para Android/iOS.
 
+* O Expo se trata de uma ferramenta para desenvolvimento mobile com React Native visando facilitar bastante o desenvolvimento da aplicação que deseja. No expo existe diversas bibliotecas prontas de forma nativa visando o aumentando a produtividade de um projeto removendo a complexidade. Você acompanha toda a construção que está sendo feita em JavaScript em aplicativos Android, iOS ou Web, o expo lhe permite isso.
 
 # Criando o Primeiro projeto
 
