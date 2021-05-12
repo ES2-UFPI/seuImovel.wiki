@@ -4,7 +4,7 @@
 
 * O Expo se trata de uma ferramenta para desenvolvimento mobile com React Native visando facilitar bastante o desenvolvimento da aplicação que deseja. No expo existe diversas bibliotecas prontas de forma nativa visando o aumentando a produtividade de um projeto removendo a complexidade. Você acompanha toda a construção que está sendo feita em JavaScript em aplicativos Android, iOS ou Web, o expo lhe permite isso.
 
-# Criando o Primeiro projeto
+# Instalando as Ferramentas
 * O primeiro passo para que possamos utilizar ambas tecnologias que foram citadas acima é fazer o download do [NodeJs](https://nodejs.org/en/download/). Lembre-se de fazer o download das versões LTS para os seus devidos sistemas operacionais.
 
 * Verifique no **terminal** do sistema se o node está funcionando corretamente. Para isso basta visualizar a versão que está instalada na sua máquina.
@@ -15,7 +15,21 @@
 
   > Para saber se a instação foi feita corretamente digite: `expo whoami`
 
-  > Após executar esse comando acima, vai aparecer uma mensagem que você não está _logado_. Não se preocupe, não é necessário realizar o _login_ 
+  > Após executar esse comando acima, vai aparecer uma mensagem que você não está _logado_. Não se preocupe, não é necessário realizar o _login_.
+
+# Criando o projeto
+* Agora daremos inicio a criação do nosso primeiro projeto. Crie uma pasta aonde irá ficar o seu projeto e abra ela no terminal.
+  >Execute o seguinte comando: **expo init 'nome do seu projeto'**
+  
+  >Ex: `expo init meuApp`
+
+  >Escolha o template do seu projeto. No nosso projeto utilizaremos o **Blank** 
+
+  >Entre na pasta que vai ser criada com o nome do seu projeto: `cd meuApp`
+
+  >Agora nós podemos iniciar o projeto que foi criado no **Expo**. Digite: `npm start`
+
+* Pronto, nossa aplicação já está rodando. O expo vai abrir uma janela no seu navegador disponibilizando a integração de versões Android/iOS/Web.
 
 
 # React Hooks
