@@ -1,9 +1,58 @@
 # FrontEnd
-## ⚙ React Hooks
+
+# Componentes
+* Uma das características mais importantes do react
+
+# React Hooks
 * Um dos principais Conceitos do react moderno é o conceito de Hooks. Hooks são funções que nos permitem fazer a ligação entre os recursos de state dentro de seu ciclo de vida apartir de componentes funcionais. O react conta com uma série de hooks internos nativos, porém também podemos criar nossos próprios hooks.
-![Hooks](https://i.imgur.com/KjF5gAJ.png)
+
+```jsx
+  const [modelo,setModelo] = useState('')
+  const [Ano,setAno] = useState('')
+  const [defeito,setDefeito] = useState('')
+  const [proprietario,setProprietario] = useState('')
+
+```
+
+No exemplo acima definimos 4 hooks de estado. Um hook de estado utiliza um dado e uma função que modifica aquele dado. No caso por exemplo da Modelo. Temos o dado modelo bem como a função setModelo que altera o valor do dado. No lado direito da igualdade o hook useState do react e passando para ele o 
+valor inicial do estado, no caso o vazio ('').
+
+# Componentes
+* Uma das características mais importantes do react é o seu sistema de componentes. Em uma página HTML, o processo de estilizar por exemplo um determinado botão e reutiliza-lo em vários locais do site, implica em copiar e colar este mesmo botão várias vezes. No react isto não ocorre, graças a capacidade de criarmos nossos próprios componentes, bem como passarmos propriedades específicas para cada "instância" desse componente. Vimos a cima 4 hooks de estado. Vamos criar um componente formulário que recebe as seguintes informações : Um Texto de placeholder , um dado que o formulario manipulará  e uma função que devidamente a modifica.
+
+```jsx
+const Formulario = ({myPlaceHolder,setData,data})=>{
+
+  return (
+  <View style = {styles.inputView}>
+      <TextInput onChangeText = {data=>setData(data)} style = {styles.input} placeholderTextColor = "#ffff" placeholder = {myPlaceHolder}></TextInput>
+  </View>
+  )
+}
+```
+O componente chamado Formulário recebe as três propriedades myPlaceHolder , setData, data. O componente retorna uma View contento um textInput. onChangeText é uma propriedade de textInput que recebe uma função que será executada quando o valor contido no TextInput mudar. No exemplo utilizamos o setData para modificar o valor de data com o campo value do TextInput.
+
+```jsx
+<Formulario setData = {setModelo} myPlaceHolder = 'Modelo'/>
+<Formulario setData = {setAno} data = {Ano} myPlaceHolder = 'Ano'/>
+<Formulario setData = {setDefeito} data = {defeito}  myPlaceHolder = 'Defeito'/>
+<Formulario data setData= {proprietario=>setProprietario(proprietario)} myPlaceHolder = 'Nome do Proprietário'/>
+```
+Criado o componente, poderiamos reutiliza-lo para cada um dos campos de input da nossa aplicação, sem a necessidade de se repetir código. No exemplo, temos um componente com poucas linhas de código, mas uma aplicação pode contar com dezenas ou dezenas de componentes com tamanhos diversos. Esse processo de estruturar a interface em componentes é uma das chaves do React.
+
+# Hooks de Efeito
+*Um dos hooks nativos do react é o useEffect. O useEffect é uma forma moderna de aderessar situações em que se deseja executar alguma atividade em determinadas fases da renderização do aplicativo. O useEffect é utilizado dentro de um componente funcional e recebe como primeiro argumento uma função que descreve o que se deseja fazer e o segundo argumento é um array contendo variáveis que deseja criar a relação do estado. Isto é, sempre que o estado de uma das variáveis passadas para o useEffect mudar, o código passado na função useEffect será executado. No caso do segundo argumento ser vazio, significa que o código do effect deverá ser executado na montagem da tela, ou seja, sempre que a tela for atualizada o código será executado.
 
 
+```jsx
+useEffect(()=>{
+   
+   alert("Olá tenha um bom dia")    
+
+},[])
+
+```
+O código acima apresenta um Hook de Efeito bem simples. Ele recebe como primeiro argumento uma função anônima que realiza um alert para o usuário e tem segundo argumento um array vazio, Ou seja, sempre que a tela for montada ou atualizada, o usuário veria essa mensagem no alert. Todos os hooks devem estar dentro um componente funcional.
 
 
 ***
