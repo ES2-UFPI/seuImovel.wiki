@@ -32,7 +32,7 @@ const Formulario = ({myPlaceHolder,setData,data})=>{
   )
 }
 ```
-O componente chamado Formulário recebe as três propriedades myPlaceHolder , setData, data. O componente retorna uma View contento um textInput. onChangeText é uma propriedade de textInput que recebe uma função que será executada quando o valor contido no TextInput mudar. No exemplo utilizamos o setData para modificar o valor de data com o campo value do TextInput.
+* O componente chamado Formulário recebe as três propriedades myPlaceHolder , setData, data. O componente retorna uma View contento um textInput. onChangeText é uma propriedade de textInput que recebe uma função que será executada quando o valor contido no TextInput mudar. No exemplo utilizamos o setData para modificar o valor de data com o campo value do TextInput.
 
 ```jsx
 <Formulario setData = {setModelo} myPlaceHolder = 'Modelo'/>
@@ -40,10 +40,10 @@ O componente chamado Formulário recebe as três propriedades myPlaceHolder , se
 <Formulario setData = {setDefeito} data = {defeito}  myPlaceHolder = 'Defeito'/>
 <Formulario data setData= {proprietario=>setProprietario(proprietario)} myPlaceHolder = 'Nome do Proprietário'/>
 ```
-Criado o componente, poderiamos reutiliza-lo para cada um dos campos de input da nossa aplicação, sem a necessidade de se repetir código. No exemplo, temos um componente com poucas linhas de código, mas uma aplicação pode contar com dezenas ou dezenas de componentes com tamanhos diversos. Esse processo de estruturar a interface em componentes é uma das chaves do React.
+* Criado o componente, poderiamos reutiliza-lo para cada um dos campos de input da nossa aplicação, sem a necessidade de se repetir código. No exemplo, temos um componente com poucas linhas de código, mas uma aplicação pode contar com dezenas ou dezenas de componentes com tamanhos diversos. Esse processo de estruturar a interface em componentes é uma das chaves do React.
 
 # Hooks de Efeito
-*Um dos hooks nativos do react é o useEffect. O useEffect é uma forma moderna de aderessar situações em que se deseja executar alguma atividade em determinadas fases da renderização do aplicativo. O useEffect é utilizado dentro de um componente funcional e recebe como primeiro argumento uma função que descreve o que se deseja fazer e o segundo argumento é um array contendo variáveis que deseja criar a relação do estado. Isto é, sempre que o estado de uma das variáveis passadas para o useEffect mudar, o código passado na função useEffect será executado. No caso do segundo argumento ser vazio, significa que o código do effect deverá ser executado na montagem da tela, ou seja, sempre que a tela for atualizada o código será executado.
+* Um dos hooks nativos do react é o useEffect. O useEffect é uma forma moderna de aderessar situações em que se deseja executar alguma atividade em determinadas fases da renderização do aplicativo. O useEffect é utilizado dentro de um componente funcional e recebe como primeiro argumento uma função que descreve o que se deseja fazer e o segundo argumento é um array contendo variáveis que deseja criar a relação do estado. Isto é, sempre que o estado de uma das variáveis passadas para o useEffect mudar, o código passado na função useEffect será executado. No caso do segundo argumento ser vazio, significa que o código do effect deverá ser executado na montagem da tela, ou seja, sempre que a tela for atualizada o código será executado.
 
 
 ```jsx
