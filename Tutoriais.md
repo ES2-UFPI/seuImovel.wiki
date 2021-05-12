@@ -1,7 +1,6 @@
 # FrontEnd
 # React-Native
-* O React Native é um framework em JavaScript voltado para desenvolvimento de aplicações Mobile Nativas e sendo ele baseado em React.
-
+* O React Native é um framework em JavaScript voltado para desenvolvimento de aplicações Mobile Nativas. O principal conceito do React-Native se trata da utilização de **componentes** para a construção de interfaces baseadas em React para renderizar aplicações para Android/iOS nativamente.
 
 # Expo
 # Criando o Primeiro projeto
