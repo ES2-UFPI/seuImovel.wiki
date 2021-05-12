@@ -44,7 +44,7 @@
 ```
 
 No exemplo acima definimos 4 hooks de estado. Um hook de estado utiliza um dado e uma função que modifica aquele dado. No caso por exemplo da Modelo. Temos o dado modelo bem como a função setModelo que altera o valor do dado. No lado direito da igualdade o hook useState do react e passando para ele o 
-valor inicial do estado, no caso o vazio ('').
+valor inicial do estado, no caso o vazio (''). Um pouco sobre hooks > https://www.youtube.com/watch?v=G-M2JX_2Z6E
 
 # Componentes
 * Uma das características mais importantes do react é o seu sistema de componentes. Em uma página HTML, o processo de estilizar por exemplo um determinado botão e reutiliza-lo em vários locais do site, implica em copiar e colar este mesmo botão várias vezes. No react isto não ocorre, graças a capacidade de criarmos nossos próprios componentes, bem como passarmos propriedades específicas para cada "instância" desse componente. Vimos a cima 4 hooks de estado. Vamos criar um componente formulário que recebe as seguintes informações : Um Texto de placeholder , um dado que o formulario manipulará  e uma função que devidamente a modifica.
@@ -68,6 +68,7 @@ const Formulario = ({myPlaceHolder,setData,data})=>{
 <Formulario data setData= {proprietario=>setProprietario(proprietario)} myPlaceHolder = 'Nome do Proprietário'/>
 ```
 * Criado o componente, poderiamos reutiliza-lo para cada um dos campos de input da nossa aplicação, sem a necessidade de se repetir código. No exemplo, temos um componente com poucas linhas de código, mas uma aplicação pode contar com dezenas ou dezenas de componentes com tamanhos diversos. Esse processo de estruturar a interface em componentes é uma das chaves do React.
+Um pouco sobre componentes >https://www.youtube.com/watch?v=Org2cV5rTbk
 
 # Hooks de Efeito
 * Um dos hooks nativos do react é o useEffect. O useEffect é uma forma moderna de aderessar situações em que se deseja executar alguma atividade em determinadas fases da renderização do aplicativo. O useEffect é utilizado dentro de um componente funcional e recebe como primeiro argumento uma função que descreve o que se deseja fazer e o segundo argumento é um array contendo variáveis que deseja criar a relação do estado. Isto é, sempre que o estado de uma das variáveis passadas para o useEffect mudar, o código passado na função useEffect será executado. No caso do segundo argumento ser vazio, significa que o código do effect deverá ser executado na montagem da tela, ou seja, sempre que a tela for atualizada o código será executado.
@@ -82,8 +83,9 @@ useEffect(()=>{
 
 ```
 O código acima apresenta um Hook de Efeito bem simples. Ele recebe como primeiro argumento uma função anônima que realiza um alert para o usuário e tem segundo argumento um array vazio, Ou seja, sempre que a tela for montada ou atualizada, o usuário veria essa mensagem no alert. Todos os hooks devem estar dentro um componente funcional.
-
-
+## Oficina APP Exemplo
+*Overview do que foi comentado anteriormente em uma tela bem simples que simularia uma requisição de serviço de uma oficina mecânica por exemplo.
+https://www.youtube.com/watch?v=Yl7MJOLQ6a8
 ***
 # BackEnd
 ## 🧾 Introdução
