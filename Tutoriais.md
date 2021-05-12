@@ -5,6 +5,18 @@
 * O Expo se trata de uma ferramenta para desenvolvimento mobile com React Native visando facilitar bastante o desenvolvimento da aplicação que deseja. No expo existe diversas bibliotecas prontas de forma nativa visando o aumentando a produtividade de um projeto removendo a complexidade. Você acompanha toda a construção que está sendo feita em JavaScript em aplicativos Android, iOS ou Web, o expo lhe permite isso.
 
 # Criando o Primeiro projeto
+* O primeiro passo para que possamos utilizar ambas tecnologias que foram citadas acima é fazer o download do [NodeJs](https://nodejs.org/en/download/). Lembre-se de fazer o download das versões LTS para os seus devidos sistemas operacionais.
+
+* Verifique no **terminal** do sistema se o node está funcionando corretamente. Para isso basta visualizar a versão que está instalada na sua máquina.
+  > `node -v`
+
+* Ainda no **terminal**, iremos fazer a instalação do Expo.
+  > `npm install -g expo-cli`
+
+  > Para saber se a instação foi feita corretamente digite: `expo whoami`
+
+  > Após executar esse comando acima, vai aparecer uma mensagem que você não está _logado_. Não se preocupe, não é necessário realizar o _login_ 
+
 
 # React Hooks
 * Um dos principais Conceitos do react moderno é o conceito de Hooks. Hooks são funções que nos permitem fazer a ligação entre os recursos de state dentro de seu ciclo de vida apartir de componentes funcionais. O react conta com uma série de hooks internos nativos, porém também podemos criar nossos próprios hooks.
