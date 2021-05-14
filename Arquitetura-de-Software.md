@@ -51,7 +51,7 @@ Ele permite criar objetos únicos para os quais há apenas uma instância. Este 
 
 ## Diagrama de Implantação
 ![Diagrama de Implantação - Explicação](https://imgur.com/X7AxU7z.png)
-* Na aplicação mobile, após alguma interação do usuário(que precise de alguma conexão com API) é feita uma requisição Http/Https 
+Na aplicação mobile, após alguma interação do usuário(que precise de alguma conexão com API) é feita uma requisição Http/Https 
 para obter dados da API Rest(Cloud Functions) que por sua vez utiliza os Controllers, que são classes que guardam toda lógica da rota
 que foi solicitada, que por sua vez utiliza, também, conexão Http/Https para obter dados que estão armazenados no servidor em Cloud do Banco de dados (Cloud Firestore). Nisso, quando essas conexões Http/Https necessárias são feitas e os são dados obtidos, é feito todo o caminho inverso ao caminho que foi descrito aqui, até chegar a resposta de volta ao usuário, já com o resultado, no dispositivo mobile. 
 
