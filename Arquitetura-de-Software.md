@@ -20,7 +20,7 @@ Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco d
 ## Detalhamento dos Módulos
 
 ### Aplicação Mobile
-Se trata de um módulo da camada de visualização, onde vai ser possível o usuário e o sistema se comunicarem. Esse módulo tem os seguintes submódulos:
+Se trata de um módulo da camada lógica, onde vai ser possível o usuário e o sistema se comunicarem. Esse módulo tem os seguintes submódulos:
 
 ### Interação
 Submódulo que se responsabiliza pela interação do usuário com as camadas lógicas da aplicação. É pela interface que o usuário poderá fornecer seus dados para criar um perfil, cadastrar um imóvel e onde haverá a saída de dados feita uma determinada requisição para a API.O usuário pode enviar ou receber dados diretamente da API Rest.  
