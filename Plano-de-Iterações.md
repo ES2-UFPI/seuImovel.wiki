@@ -53,6 +53,37 @@
 </tbody>
 </table>
 
+## Papéis
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Papel</th>
+<th align="left">Nome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Desenvolvedor e Avaliador</td>
+<td align="left"><a href="https://github.com/icarolelis1">Icaro Lelis</a></td>
+</tr>
+<tr>
+<td align="left">Desenvolvedor e Avaliador</td>
+<td align="left"><a href="https://github.com/joaomota59">João Lucas S. Mota</a></td>
+</tr>
+<tr>
+<td align="left">Desenvolvedor e Avaliador</td>
+<td align="left"><a href="https://github.com/michael-zero">Michael Lesley</a></td>
+</tr>
+<tr>
+<td align="left">Desenvolvedor e Avaliador</td>
+<td align="left"><a href="https://github.com/rodrigoelyel">Rodrigo Elyel</a></td>
+</tr>
+</tbody>
+</table>
+
+## História Planejada
+
 <table role="table">
 <thead>
 <tr>
@@ -110,3 +141,11 @@
 
 </tbody>
 </table>
+
+## Sprint Review
+
+### Planejado
+
+* Listagem de Imóveis: Permite que o usuário possa listar todos Imóveis disponíveis para Alugar/Vender
+* Imóveis no Mapa: Permite que o usuário possa ver todos imóveis mais próximo a ele, no mapa
+* Upgrade Premium: Permite que o usuário faça upgrade de sua conta para a conta Premium
