@@ -27,3 +27,4 @@
 > > > * [Execução no Servidor remoto](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#execu%C3%A7%C3%A3o-no-servidor-remoto)
 > > > * [Routes, Controllers e Cloud Firestore (Database)](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#routes-controllers-e-cloud-firestoredatabase)
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1NhiM8laT1olC1gZ6pUKo9VX2LQYvgIa0iOYbUH3rRXo/edit?usp=sharing)
+* [Plano de Iterações](https://github.com/ES2-UFPI/seuImovel/wiki/Plano-de-Itera%C3%A7%C3%B5es)
