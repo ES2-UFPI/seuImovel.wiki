@@ -12,7 +12,7 @@
 </thead>
 <tbody>
 <tr>
-<td>06/12/2020</td>
+<td>15/05/2021</td>
 <td>0.1</td>
 <td>Sprint 1: Planejamento</td>
 <td><a href="https://github.com/joaomota59">João Lucas S. Mota</a></td>
