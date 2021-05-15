@@ -1,1 +1,112 @@
-#Plano de Iterações
+# Plano de Iterações
+
+# Histórico de revisões deste documento
+<table role="table">
+<thead>
+<tr>
+<th>Data</th>
+<th>Versão</th>
+<th>Descrição</th>
+<th>Ator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>06/12/2020</td>
+<td>0.1</td>
+<td>Sprint 1: Planejamento</td>
+<td><a href="https://github.com/joaomota59">João Lucas S. Mota</a></td>
+</tr>
+</tbody>
+</table>
+
+# 1º Iteração
+## Informações do Sprint
+<table role="table">
+<thead>
+<tr>
+<th align="left">Descrição</th>
+<th align="left">Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Data de Início</td>
+<td align="left">17/05/2021</td>
+</tr>
+<tr>
+<td align="left">Data de Término</td>
+<td align="left">31/05/2021</td>
+</tr>
+<tr>
+<td align="left">Total de Pontos</td>
+<td align="left">19</td>
+</tr>
+<tr>
+<td align="left">Duração</td>
+<td align="left">14 dias</td>
+</tr>
+<tr>
+<td align="left">Líder</td>
+<td align="left"><a href="https://github.com/joaomota59">João Lucas S. Mota</a></td>
+</tr>
+</tbody>
+</table>
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Casos de Uso</th>
+<th align="left">Tarefa</th>
+<th align="left">Issues</th>
+<th align="left">Pontos</th>
+<th align="left">Responsável</th>
+<th align="left">Finalizada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Gestão de Imóveis</td>
+<td align="left">Listagem de Imóveis</td>
+<td align="left">
+<!--
+<a href="https://github.com/ES2-UFPI/QuizMania/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/15">#15</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/19">#19</a>
+-->
+</td>
+<td align="left">6</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo</a> (<a href="">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+<tr>
+<td align="left">Gestão de Imóveis</td>
+<td align="left">Imóveis no mapa</td>
+<td align="left">
+<!--
+<a href="https://github.com/ES2-UFPI/QuizMania/issues/2">#2</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/8">#8</a>
+-->
+</td>
+<td align="left">7</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo</a> (<a href="">Frontend</a>)<br></td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+<tr>
+<td align="left">Configurações do Usuários</td>
+<td align="left">Upgrade Premium</td>
+<td align="left">
+<!--
+<a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
+-->
+</td>
+<td align="left">6</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo</a> (<a href="">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+
+</tbody>
+</table>
