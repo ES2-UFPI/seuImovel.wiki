@@ -151,7 +151,7 @@
 
 
 <tr>
-<td align="left">Configurações do Usuários</td>
+<td align="left">Configurações do Usuário</td>
 <td align="left">Upgrade Premium</td>
 <td align="left">
 <!--
