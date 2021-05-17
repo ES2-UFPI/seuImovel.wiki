@@ -135,13 +135,13 @@
 
 <tr>
 <td align="left">Configuracão do Usuário</td>
-<td align="left">Configurações do Usuário</td>
+<td align="left">Configuração do Plano do Usuário</td>
 <td align="left">
 <!--
 <a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
 -->
 </td>
-<td align="left">3</td>
+<td align="left">5</td>
 <td align="left">
 <a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
