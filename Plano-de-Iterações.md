@@ -172,7 +172,7 @@
 <td align="left">Cadastrar Imóvel</td>
 <td align="left">
 <!--
-<a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
 -->
 </td>
 <td align="left">3</td>
