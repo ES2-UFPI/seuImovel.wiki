@@ -16,6 +16,8 @@
   > Para saber se a instação foi feita corretamente digite: `expo whoami`
 
   > Após executar esse comando acima, vai aparecer uma mensagem que você não está _logado_. Não se preocupe, não é necessário realizar o _login_.
+* [Vídeo - Tutorial parte 1](https://drive.google.com/file/d/1BWDs7QDaxgDvxfFmDq08BL3cFW0EU04U/view?usp=sharing)
+* [Vídeo - Tutorial parte 2](https://drive.google.com/file/d/1UTHxeF_XntnP0k8r0g9JxV7KPeyERUxz/view?usp=sharing)
 
 # Criando o projeto
 * Agora daremos inicio a criação do nosso primeiro projeto. Crie uma pasta aonde irá ficar o seu projeto e abra ela no terminal.
