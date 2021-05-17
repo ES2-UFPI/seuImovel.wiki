@@ -86,7 +86,7 @@ useEffect(()=>{
 ```
 O código acima apresenta um Hook de Efeito bem simples. Ele recebe como primeiro argumento uma função anônima que realiza um alert para o usuário e tem segundo argumento um array vazio, Ou seja, sempre que a tela for montada ou atualizada, o usuário veria essa mensagem no alert. Todos os hooks devem estar dentro um componente funcional.
 ## Oficina APP Exemplo
-*Overview do que foi comentado anteriormente em uma tela bem simples que simularia uma requisição de serviço de uma oficina mecânica por exemplo.
+* Overview do que foi comentado anteriormente em uma tela bem simples que simularia uma requisição de serviço de uma oficina mecânica por exemplo.
 https://www.youtube.com/watch?v=Yl7MJOLQ6a8
 ***
 # BackEnd
