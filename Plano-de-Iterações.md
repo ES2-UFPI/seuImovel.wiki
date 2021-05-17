@@ -188,6 +188,8 @@
 
 ### Planejado
 
-* Listagem de Imóveis: Permite que o usuário possa listar todos Imóveis disponíveis para Alugar/Vender
-* Imóveis no Mapa: Permite que o usuário possa ver todos imóveis mais próximo a ele, no mapa
-* Upgrade Premium: Permite que o usuário faça upgrade de sua conta para a conta Premium
+* Listagem de Imóveis: Permite que o usuário possa listar todos Imóveis disponíveis para Alugar/Vender.
+* Imóveis no Mapa: Permite que o usuário possa ver todos imóveis mais próximo a ele, no mapa.
+* Configurações do Usuário: Permite que o usuário modifique as configurações de seu perfil.
+* Upgrade Premium: Permite que o usuário faça upgrade de sua conta para a conta Premium.
+* Cadastrar Imóvel: Permite que o usuário possa cadastrar seu imóvel.
