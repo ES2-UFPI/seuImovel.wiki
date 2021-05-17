@@ -103,9 +103,10 @@
 <td align="left">Gestão de Imóveis</td>
 <td align="left">Listagem de Imóveis</td>
 <td align="left">
-<!--
-<a href="https://github.com/ES2-UFPI/QuizMania/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/15">#15</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/19">#19</a>
--->
+
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/3">#3</a>
+
+
 </td>
 <td align="left">6</td>
 <td align="left">
@@ -120,9 +121,7 @@
 <td align="left">Gestão de Imóveis</td>
 <td align="left">Imóveis no mapa</td>
 <td align="left">
-<!--
-<a href="https://github.com/ES2-UFPI/QuizMania/issues/2">#2</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/8">#8</a>
--->
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
 </td>
 <td align="left">7</td>
 <td align="left">
@@ -137,9 +136,7 @@
 <td align="left">Configuracão do Usuário</td>
 <td align="left">Configuração do Plano do Usuário</td>
 <td align="left">
-<!--
-<a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
--->
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/5">#5</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/6">#6</a>
 </td>
 <td align="left">5</td>
 <td align="left">
@@ -154,9 +151,7 @@
 <td align="left">Configurações do Usuário</td>
 <td align="left">Upgrade Premium</td>
 <td align="left">
-<!--
-<a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
--->
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/4">#4</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/9">#9</a>
 </td>
 <td align="left">6</td>
 <td align="left">
