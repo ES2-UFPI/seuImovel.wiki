@@ -134,8 +134,8 @@
 
 
 <tr>
-<td align="left">Cadastrar Usuário</td>
-<td align="left">Cadastro de Usuário</td>
+<td align="left">Configuracão do Usuário</td>
+<td align="left">Configurações do Usuário</td>
 <td align="left">
 <!--
 <a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
