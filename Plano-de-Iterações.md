@@ -40,7 +40,7 @@
 </tr>
 <tr>
 <td align="left">Total de Pontos</td>
-<td align="left">19</td>
+<td align="left">25</td>
 </tr>
 <tr>
 <td align="left">Duração</td>
@@ -120,10 +120,26 @@
 </td>
 <td align="left">7</td>
 <td align="left">
-<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="">Frontend</a>)<br></td>
+<a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="">Frontend</a>)<br></td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
 <input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
 </tr>
+
+<tr>
+<td align="left">Cadastrar Usuário</td>
+<td align="left">Cadastro de Usuário</td>
+<td align="left">
+<!--
+<a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
+-->
+</td>
+<td align="left">3</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+
 <tr>
 <td align="left">Configurações do Usuários</td>
 <td align="left">Upgrade Premium</td>
@@ -138,6 +154,25 @@
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
 <input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
 </tr>
+
+<tr>
+<td align="left">Gestão de Imóvel</td>
+<td align="left">Cadastrar Imóvel</td>
+<td align="left">
+<!--
+<a href="https://github.com/ES2-UFPI/QuizMania/issues/3">#3</a>, <a href="https://github.com/ES2-UFPI/QuizMania/issues/9">#9</a>
+-->
+</td>
+<td align="left">3</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+
+
+
+
 
 </tbody>
 </table>
