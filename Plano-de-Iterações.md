@@ -40,7 +40,7 @@
 </tr>
 <tr>
 <td align="left">Total de Pontos</td>
-<td align="left">25</td>
+<td align="left">27</td>
 </tr>
 <tr>
 <td align="left">Duração</td>
