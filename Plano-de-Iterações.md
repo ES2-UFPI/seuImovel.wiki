@@ -105,6 +105,7 @@
 <td align="left">
 
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/3">#3</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
 
 
 </td>
@@ -122,6 +123,7 @@
 <td align="left">Imóveis no mapa</td>
 <td align="left">
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
 </td>
 <td align="left">7</td>
 <td align="left">
