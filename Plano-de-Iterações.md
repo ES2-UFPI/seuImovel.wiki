@@ -245,3 +245,7 @@
 > * Imóveis no Mapa(Ícaro)
 
 ### Sprint Retrospective
+
+### Ações
+
+### Problemas
