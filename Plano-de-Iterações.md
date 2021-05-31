@@ -231,3 +231,9 @@
 * Configurações do Usuário: Permite que o usuário modifique as configurações de seu perfil.
 * Upgrade Premium: Permite que o usuário faça upgrade de sua conta para a conta Premium.
 * Cadastrar Imóvel: Permite que o usuário possa cadastrar seu imóvel.
+
+### Implementado 
+* BACKEND
+> * Listagem de Imóveis(JLUCAS E MICHAEL), Imóveis no Mapa(JLUCAS E MICHAEL), Configurações do Usuário(JLUCAS E MICHAEL), Upgrade Premium(JLUCAS E MICHAEL) e Cadastrar Imóvel(JLUCAS E MICHAEL)
+* FRONTEND
+> * Listagem de Imóveis(RODRIGO), Configurações do Usuário(RODRIGO), Imóveis no Mapa(Ícaro)
