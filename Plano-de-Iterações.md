@@ -184,7 +184,43 @@
 
 
 </tbody>
+</table>´
+
+## Avaliação
+
+<table role="table">
+<thead>
+<tr>
+<th>Membro</th>
+<th>Desempenho</th>
+<th>Avaliação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/joaomota59">João Lucas Mota</a></td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><a href="https://github.com/michael-zero">Michael Lesley</a></td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><a href="https://github.com/icarolelis1">Ícaro Lelis</a></td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
+</tr>
+</tbody>
 </table>
+
+
 
 ## Sprint Review
 
