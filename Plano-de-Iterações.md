@@ -247,5 +247,8 @@
 ### Sprint Retrospective
 
 ### Ações
-
+Nossas issues foram criadas pensando tanto na parte do backend quanto do frontend, logo criamos as mesmas issues diferenciando apenas o nome final. 
 ### Problemas
+O principal problema foi de alguns integrantes não saberem utilizar as frameworks escolhidas para o projeto. 
+O tempo também foi algo que dificultou.
+Tivemos também problema de máquina, no sentido de o hardware não suportar rodar a aplicação. 
