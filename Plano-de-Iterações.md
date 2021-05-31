@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td><a href="https://github.com/icarolelis1">Ícaro Lelis</a></td>
-<td>Executou com êxito as atividades propostas.</td>
+<td>Tela de cadastro e configurações do plano do usuário não foram finalizadas.</td>
 <td>0.7</td>
 </tr>
 </tbody>
