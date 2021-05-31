@@ -234,6 +234,13 @@
 
 ### Implementado 
 * BACKEND
-> * Listagem de Imóveis(JLUCAS E MICHAEL), Imóveis no Mapa(JLUCAS E MICHAEL), Configurações do Usuário(JLUCAS E MICHAEL), Upgrade Premium(JLUCAS E MICHAEL) e Cadastrar Imóvel(JLUCAS E MICHAEL)
+> * Listagem de Imóveis(JLUCAS E MICHAEL)
+> * Imóveis no Mapa(JLUCAS E MICHAEL) 
+> * Configurações do Usuário(JLUCAS E MICHAEL)
+> * Upgrade Premium(JLUCAS E MICHAEL)
+> * Cadastrar Imóvel(JLUCAS E MICHAEL)
+
 * FRONTEND
-> * Listagem de Imóveis(RODRIGO), Configurações do Usuário(RODRIGO), Imóveis no Mapa(Ícaro)
+> * Listagem de Imóveis(RODRIGO)
+> * Configurações do Usuário(RODRIGO)
+> * Imóveis no Mapa(Ícaro)
