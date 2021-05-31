@@ -244,3 +244,5 @@
 > * Listagem de Imóveis(RODRIGO)
 > * Configurações do Usuário(RODRIGO)
 > * Imóveis no Mapa(Ícaro)
+
+### Sprint Retrospective
