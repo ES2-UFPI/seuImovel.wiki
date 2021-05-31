@@ -235,7 +235,6 @@
 ### Implementado 
 * BACKEND
 > * Listagem de Imóveis(JLUCAS E MICHAEL)
-> * Imóveis no Mapa(JLUCAS E MICHAEL) 
 > * Configurações do Usuário(JLUCAS E MICHAEL)
 > * Upgrade Premium(JLUCAS E MICHAEL)
 > * Cadastrar Imóvel(JLUCAS E MICHAEL)
