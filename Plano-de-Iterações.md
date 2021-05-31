@@ -184,7 +184,7 @@
 
 
 </tbody>
-</table>´
+</table>
 
 ## Avaliação de Desempenho
 
