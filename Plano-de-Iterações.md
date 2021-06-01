@@ -17,7 +17,32 @@
 <td>Sprint 1: Planejamento</td>
 <td><a href="https://github.com/joaomota59">João Lucas S. Mota</a></td>
 </tr>
+
+
+
+
+
+<tr>
+<td>28/05/2021</td>
+<td>0.2</td>
+<td>Sprint 1: Avaliação de Desempenho</td>
+<td><a href="https://github.com/joaomota59">João Lucas S. Mota</a></td>
+</tr>
 </tbody>
+
+
+
+
+<tr>
+<td>29/05/2021</td>
+<td>0.3</td>
+<td>Sprint 1: Review e Retrospective</td>
+<td><a href="https://github.com/michael-zero">Michael Lesley</a></td>
+</tr>
+</tbody>
+
+
+
 </table>
 
 # 1º Iteração
