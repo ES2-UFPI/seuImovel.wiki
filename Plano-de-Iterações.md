@@ -215,7 +215,7 @@
 <tr>
 <td><a href="https://github.com/icarolelis1">Ícaro Lelis</a></td>
 <td>Tela de cadastro e configurações do plano do usuário não foram finalizadas.</td>
-<td>0.7</td>
+<td>0.8</td>
 </tr>
 </tbody>
 </table>
