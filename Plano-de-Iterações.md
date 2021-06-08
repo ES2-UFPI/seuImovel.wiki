@@ -249,7 +249,7 @@
 
 ## Sprint Review
 
-### Planejado
+### Planejamento
 
 * Listagem de Imóveis: Permite que o usuário possa listar todos Imóveis disponíveis para Alugar/Vender.
 * Imóveis no Mapa: Permite que o usuário possa ver todos imóveis mais próximo a ele, no mapa.
@@ -492,4 +492,18 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 </tbody>
 </table>
+
+## Sprint Review
+
+### Planejamento
+
+* Avaliar Imóvel: permite que o usuário dê uma curtida no imóvel. 
+* Imóveis no Mapa: Correção da quantidade de imóveis no mapa. 
+* Notificação: Permite que o usuário seja notificado quando um novo imóvel for cadastrado. 
+* Upgrade Premium: Correção na quantidade planos do usuário.
+* Cadastrar Imóvel: Correção na implementação da funcionalidade. 
+* Gerenciar Imóvel: permite que o usuário altere informações de um imóvel anunciado. 
+* Gerenciar Perfil: Permite que o usuário modifique as configurações de seu perfil.
+* Buscar Imóvel: permite que o usuário busque imóveis numa determinada região escolhida. 
+
 
