@@ -371,7 +371,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 
 </td>
-<td align="left">6</td>
+<td align="left">2</td>
 <td align="left">
 <a href="https://github.com/joaomota59">João Lucas</a>,(<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
@@ -387,7 +387,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
 </td>
-<td align="left">7</td>
+<td align="left">3</td>
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)<br></td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
@@ -417,7 +417,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/4">#4</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/9">#9</a>
 </td>
-<td align="left">6</td>
+<td align="left">3</td>
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
@@ -434,7 +434,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/8">#8</a>
 
 </td>
-<td align="left">3</td>
+<td align="left">7</td>
 
 <td align="left">
 <a href="https://github.com/michael-zero">Michael Lesley</a><br>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
@@ -452,7 +452,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
 </td>
-<td align="left">7</td>
+<td align="left">5</td>
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)<a href="https://github.com/joaomota59">João Lucas, </a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Backend</a>)<br></td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
@@ -466,7 +466,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
 </td>
-<td align="left">7</td>
+<td align="left">5</td>
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)<a href="https://github.com/joaomota59">João Lucas, </a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Backend</a>)<br></td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
@@ -481,7 +481,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
 </td>
-<td align="left">7</td>
+<td align="left">4</td>
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>) 
 <br></td>
