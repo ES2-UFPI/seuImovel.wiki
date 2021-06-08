@@ -363,7 +363,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 
 <td align="left">Gestão de Imóveis</td>
-<td align="left">Listagem de Imóveis</td>
+<td align="left">Avaliar Imóveis</td>
 <td align="left">
 
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/3">#3</a>
@@ -404,7 +404,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 </td>
 <td align="left">5</td>
 <td align="left">
-<a href="https://github.com/joaomota59">João Lucas</a>,<a href="https://github.com/michael-zero">Michael Lesley</a><br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<a href="https://github.com/joaomota59">João Lucas</a>,<a href="https://github.com/michael-zero">Michael Lesley</a><br>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
 <input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Não</li></ul></td>
 </tr>
@@ -437,7 +437,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">3</td>
 
 <td align="left">
-<a href="https://github.com/michael-zero">Michael Lesley</a><br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<a href="https://github.com/michael-zero">Michael Lesley</a><br>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
 
 <input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
