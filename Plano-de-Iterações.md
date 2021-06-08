@@ -293,11 +293,11 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <tbody>
 <tr>
 <td align="left">Data de Início</td>
-<td align="left">02/05/2021</td>
+<td align="left">14/06/2021</td>
 </tr>
 <tr>
 <td align="left">Data de Término</td>
-<td align="left">16/05/2021</td>
+<td align="left">28/06/2021</td>
 </tr>
 <tr>
 <td align="left">Total de Pontos</td>
@@ -341,6 +341,110 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Desenvolvedor e Avaliador</td>
 <td align="left"><a href="https://github.com/rodrigoelyel">Rodrigo Elyel</a></td>
 </tr>
+</tbody>
+</table>
+
+## História Planejada
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Casos de Uso</th>
+<th align="left">Tarefa</th>
+<th align="left">Issues</th>
+<th align="left">Pontos</th>
+<th align="left">Responsável</th>
+<th align="left">Finalizada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+
+
+
+<td align="left">Gestão de Imóveis</td>
+<td align="left">Listagem de Imóveis</td>
+<td align="left">
+
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/3">#3</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
+
+
+</td>
+<td align="left">6</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a> <a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Sim</li></ul></td>
+</tr>
+<tr>
+
+
+
+<td align="left">Gestão de Imóveis</td>
+<td align="left">Imóveis no mapa</td>
+<td align="left">
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
+</td>
+<td align="left">7</td>
+<td align="left">
+<a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)<br></td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Sim</li></ul></td>
+</tr>
+
+
+
+<tr>
+<td align="left">Configuracão do Usuário</td>
+<td align="left">Configuração do Plano do Usuário</td>
+<td align="left">
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/5">#5</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/6">#6</a>
+</td>
+<td align="left">5</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Sim</li></ul></td>
+</tr>
+
+
+
+<tr>
+<td align="left">Configurações do Usuário</td>
+<td align="left">Upgrade Premium</td>
+<td align="left">
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/4">#4</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/9">#9</a>
+</td>
+<td align="left">6</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+
+
+
+<tr>
+<td align="left">Gestão de Imóvel</td>
+<td align="left">Cadastrar Imóvel</td>
+<td align="left">
+
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/8">#8</a>
+
+</td>
+<td align="left">3</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+
+
+
+
+
 </tbody>
 </table>
 
