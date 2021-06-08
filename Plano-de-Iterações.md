@@ -366,8 +366,8 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Avaliar Imóvel</td>
 <td align="left">
 
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/3">#3</a>
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/44">#44</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/43">#43</a>
+
 
 
 </td>
@@ -385,7 +385,6 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Imóveis no mapa</td>
 <td align="left">
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
 </td>
 <td align="left">3</td>
 <td align="left">
@@ -400,7 +399,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Configurações do Usuário</td>
 <td align="left">Notificação</td>
 <td align="left">
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/5">#5</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/6">#6</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/45">#45</a>
 </td>
 <td align="left">5</td>
 <td align="left">
@@ -415,7 +414,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Configurações do Usuário</td>
 <td align="left">Upgrade Premium</td>
 <td align="left">
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/4">#4</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/9">#9</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/4">#4</a>
 </td>
 <td align="left">3</td>
 <td align="left">
@@ -431,7 +430,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Cadastrar Imóvel</td>
 <td align="left">
 
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/8">#8</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/8">#8</a>
 
 </td>
 <td align="left">7</td>
@@ -449,8 +448,8 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Gestão de Imóvel</td>
 <td align="left">Gerenciar Imóvel</td>
 <td align="left">
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/46">#46</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/47">#47</a>
 </td>
 <td align="left">5</td>
 <td align="left">
@@ -478,8 +477,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Gestão de Imóvel</td>
 <td align="left">Buscar Imóvel</td>
 <td align="left">
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/49">#49</a>
 </td>
 <td align="left">4</td>
 <td align="left">
