@@ -301,7 +301,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 </tr>
 <tr>
 <td align="left">Total de Pontos</td>
-<td align="left"></td>
+<td align="left">34</td>
 </tr>
 <tr>
 <td align="left">Duração</td>
