@@ -349,7 +349,9 @@ async index(request, response){
 ```
 
 # Testes
-
+## Actions - BackEnd
+* Testes para cadastro de imóvel e configuração do usuário</br>
+![Testes no Actions](https://imgur.com/j7KC6nf.png)
 
 
 
