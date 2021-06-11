@@ -354,8 +354,8 @@ async index(request, response){
 ![Testes no Actions](https://imgur.com/j7KC6nf.png)
 
 
-## Arquivo de teste
-> functions/test
+* Arquivo de teste
+> functions/test/test.js
 ```javascript
 const assert = require('assert');
 const Imovel = require('../src/classes/imovel')//classe imóvel
@@ -465,6 +465,47 @@ describe("Testes Imóvel",()=>{//dentro do decribe que serão colocados os teste
 
 })
 ```
+
+* Classe Configurações do Usuário
+> functions/src/classes/ConfigUsurio.js
+```javascript
+module.exports = class ConfigUsuario {
+    constructor(plano, descricaoPlano, notificacoes, raioNotificacoes) {
+      this.plano = plano, 
+      this.descricaoPlano = descricaoPlano,
+      this.notificacoes = Boolean(notificacoes), 
+      this.raioNotificacoes = Number(raioNotificacoes) 
+    }
+}
+
+```
+
+
+
+* Classe Imóvel
+> functions/src/classes/imovel.js
+```javascript
+module.exports = class imovel {
+    constructor(cpf, descricao, numero, banheiros, complemento, dimensao, imagens, latitude, longitude, proprietario, quartos, tipo, valor) {
+        this.cpf = String(cpf);
+        this.descricao = String(descricao);
+        this.numero = parseInt(String(numero));
+        this.banheiros = parseInt(String(banheiros));
+        this.complemento = String(complemento);
+        this.dimensao = Number(dimensao);
+        this.imagens = imagens;
+        this.latitude = Number(latitude);
+        this.longitude = Number(longitude);
+        this.proprietario = String(proprietario);
+        this.quartos = parseInt(String(quartos));
+        this.tipo = String(tipo);
+        this.valor = Number(valor);
+    }
+
+  
+}
+```
+
 
 
 
