@@ -462,7 +462,8 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Gerenciar Perfil do Usuário</td>
 <td align="left">Gerenciar Perfil</td>
 <td align="left">
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#50</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/48">#48</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/50">#50</a>
 </td>
 <td align="left">5</td>
 <td align="left">
