@@ -363,7 +363,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 
 <td align="left">Gestão de Imóvel</td>
-<td align="left">Avaliar Imóvel</td>
+<td align="left">Favoritar Imóvel</td>
 <td align="left">
 
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/44">#44</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/43">#43</a>
@@ -495,7 +495,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 ### Planejamento
 
-* Avaliar Imóvel: permite que o usuário dê uma curtida no imóvel. 
+* Favoritar Imóvel: Permite que o usuário favorite imóvel para receber notificações caso o preço do imóvel seja alterado. 
 * Imóveis no Mapa: Correção da quantidade de imóveis no mapa. 
 * Notificação: Permite que o usuário seja notificado quando um novo imóvel for cadastrado. 
 * Upgrade Premium: Correção na quantidade planos do usuário.
