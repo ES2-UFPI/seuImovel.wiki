@@ -373,7 +373,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 </td>
 <td align="left">2</td>
 <td align="left">
-<a href="https://github.com/joaomota59">João Lucas</a>,(<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<a href="https://github.com/joaomota59">João Lucas</a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/RodrigoElyel">Rodrigo</a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
 <input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
 </tr>
@@ -495,7 +495,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 ### Planejamento
 
-* Favoritar Imóvel: Permite que o usuário favorite imóvel para receber notificações caso o preço do imóvel seja alterado. 
+* Favoritar Imóvel: Permite que o usuário favoritar imóvel para receber notificações caso o preço do imóvel seja alterado. 
 * Imóveis no Mapa: Correção da quantidade de imóveis no mapa. 
 * Notificação: Permite que o usuário seja notificado quando um novo imóvel for cadastrado. 
 * Upgrade Premium: Correção na quantidade planos do usuário.
