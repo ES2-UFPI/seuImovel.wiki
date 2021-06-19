@@ -399,11 +399,11 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Configurações do Usuário</td>
 <td align="left">Notificação</td>
 <td align="left">
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/45">#45</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/45">#45</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/61">#61</a>
 </td>
 <td align="left">5</td>
 <td align="left">
-<a href="https://github.com/joaomota59">João Lucas</a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<a href="https://github.com/joaomota59">João Lucas</a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>, <a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
 <input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Sim</li></ul></td>
 </tr>
@@ -462,8 +462,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Gerenciar Perfil do Usuário</td>
 <td align="left">Gerenciar Perfil</td>
 <td align="left">
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/48">#48</a>
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/50">#50</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/48">#48</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/50">#50</a>
 </td>
 <td align="left">5</td>
 <td align="left">
