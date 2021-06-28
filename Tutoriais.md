@@ -350,7 +350,7 @@ async index(request, response){
 
 # Testes
 ## Actions - BackEnd
-* Os testes implementados sempre executados pelas **Actions** do backend.
+* Os testes implementados sempre são executados pelas **Actions** do backend.
 * Testes para cadastro de imóvel e configuração do usuário.<br/>
 ![Testes no Actions](https://imgur.com/j7KC6nf.png)
 
