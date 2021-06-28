@@ -541,5 +541,16 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 :heavy_check_mark: Gerenciar Perfil: Desenvolver tela que permita ao usuário editar todas informações pessoais do perfil cadastrado.<br/>
 :heavy_check_mark: Buscar Imóvel: Desenvolver na tela, **imóveis no mapa**, um componente que permita que o usuário busque imóveis numa determinada região de interesse. <br/>
 
-### Palavras chaves
-* Logística: Referência a lógica usada no Backend
+### :checkered_flag: Implementado
+* Todas tarefas planejadas foram realizadas com sucesso.
+
+## :arrows_counterclockwise: Sprint Retrospective
+
+
+### :x: Problemas
+:heavy_check_mark: Pequenos bugs após a edição de um imóvel que em seguida retrocede para a tela de listagem, as informações do imóvel são alteradas no Firestore com sucesso porém as informações contidas na listagem de imóveis não são atualizadas, nem as informações no tela de imóvel no mapa.<br/>
+:heavy_check_mark: Issue relacionada a deleção de imagens do servidor em nuvem durante a edição do imóvel pelo usuário não precisou ser usada, durante o desenvolvimento da aplicação foi notado por alguns integrantes que não haveria necessidade desta issue no momento, apenas durante a remoção do imóvel pelo usuário, isso acabou ocasionando uma maior perda de tempo.
+
+### :ballot_box_with_check: Ações
+:heavy_check_mark: Aprofundar o conhecimento sobre o useContext API para com isso remover o bug de informações após alguma atualização dos dados no servidor cloud.<br/>
+:heavy_check_mark: Fazer mais rodadas no planning poker com intuito de aprofundar ideias sobre o que será desenvolvido, evitando que issues desnecessárias sejam criadas no sprint.<br/>
