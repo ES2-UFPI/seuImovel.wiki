@@ -528,17 +528,18 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 </table>
 
 
-## Sprint Review
+## :octocat: Sprint Review
 
-### Planejamento
+### 🧾 Planejamento
 
-* Favoritar Imóvel: Permite que o usuário favoritar imóvel para receber notificações caso o preço do imóvel seja alterado. 
-* Imóveis no Mapa: Correção da quantidade de imóveis no mapa. 
-* Notificação: Permite que o usuário seja notificado quando um novo imóvel for cadastrado. 
-* Upgrade Premium: Correção na quantidade planos do usuário.
-* Cadastrar Imóvel: Correção na implementação da funcionalidade. 
-* Gerenciar Imóvel: permite que o usuário altere informações de um imóvel anunciado. 
-* Gerenciar Perfil: Permite que o usuário modifique as configurações de seu perfil.
-* Buscar Imóvel: permite que o usuário busque imóveis numa determinada região escolhida. 
+:heavy_check_mark: Favoritar Imóvel: Desenvolver tela e logística(Front e Back) que permitam, ao usuário, favoritar imóvel para permitir, em seguida, um acesso fácil ao imóvel que este ficou interessado e ainda permite que o usuário receba notificações caso o preço do imóvel seja alterado.<br/>
+:heavy_check_mark: Imóveis no Mapa: Desenvolver ajuste na quantidade imóveis exibidos no mapa permitindo que o usuário consiga ter acesso a todos imóveis que já foram cadastrados na plataforma. <br/>
+:heavy_check_mark: Notificação: Desenvolver logistica(Frontend e Backend) que permita que as notificações cheguem ao dispositivo do usuário, automaticamente(push notification), após alguma alteração no preço do imóvel, notificando se o preço diminuiu ou aumentou. <br/>
+:heavy_check_mark: Upgrade Premium: Desenvolver na tela/modal(mudar plano), do SPRINT I, mais possibilidades de plano premium possíveis para o usuário, no qual, cada plano corresponde uma quantidade específica de fotos e imóveis que o usuário pode colocar na plataforma, sendo que a qualidade do plano deve ser diretamente proporcional as vantagens correspondentes(mais imóveis cadastrados e mais fotos por imóvel).<br/>
+:heavy_check_mark: Cadastrar Imóvel: Ajustar na tela que começou no SPRINT I, no qual possa permitir o Cadastro de imóvel com verificação de que as fotos que o usuário colocar devam ser atreladas ao seu plano atual, ou seja, se o usuário tentar colocar mais fotos além do permitido o sistema proibirá, além disso deve ser desenvolvida na tela do cadastro a possibilidade de usuário escolher no mapa a localização precisa de seu imóvel. <br/>
+:heavy_check_mark: Gerenciar Imóvel: Desenvolver tela que permita ao usuário editar todas informações do imóveis que ele possui. <br/>
+:heavy_check_mark: Gerenciar Perfil: Desenvolver tela que permita ao usuário editar todas informações pessoais do perfil cadastrado.<br/>
+:heavy_check_mark: Buscar Imóvel: Desenvolver na tela, **imóveis no mapa**, um componente que permita que o usuário busque imóveis numa determinada região de interesse. <br/>
 
-
+### Palavras chaves
+* Logística: Referência a lógica usada no Backend
