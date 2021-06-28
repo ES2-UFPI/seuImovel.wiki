@@ -541,7 +541,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 </tr>
 <tr>
 <td><a href="https://github.com/icarolelis1">Ícaro Lelis</a></td>
-<td>Tela de gerenciamento de imóvel não concluída.</td>
+<td>Não cumpriu uma das propostas da Reunião diária.</td>
 <td>0.9</td>
 </tr>
 </tbody>
