@@ -574,3 +574,6 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 ### :ballot_box_with_check: Ações
 :heavy_check_mark: Aprofundar o conhecimento sobre o useContext API para com isso remover o bug de informações após alguma atualização dos dados no servidor cloud.<br/>
 :heavy_check_mark: Fazer mais rodadas no planning poker com intuito de aprofundar ideias sobre o que será desenvolvido, evitando que issues desnecessárias sejam criadas no sprint.<br/>
+
+### :pushpin: Testes do Sprint 2
+:heavy_check_mark: Clique [aqui](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#testes) para ver os testes realizados neste Sprint.<br/>
