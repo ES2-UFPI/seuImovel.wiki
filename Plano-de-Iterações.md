@@ -366,8 +366,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Favoritar Imóvel</td>
 <td align="left">
 
-<a href="https://github.com/ES2-UFPI/seuImovel/issues/44">#44</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/43">#43</a>
-<br/><a href="https://github.com/ES2-UFPI/seuImovel/issues/83">#83</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/75">#75</a>
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/44">#44</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/43">#43</a><br/><a href="https://github.com/ES2-UFPI/seuImovel/issues/83">#83</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/75">#75</a>
 
 
 
