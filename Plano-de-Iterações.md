@@ -42,14 +42,14 @@
 
 
 <tr>
-<td>09/06/2021</td>
+<td>27/06/2021</td>
 <td>0.2.0</td>
 <td>Sprint 2: Avaliação de Desempenho</td>
 <td><a href="https://github.com/michael-zero">Michael Lesley</a></td>
 </tr>
 
 <tr>
-<td>09/06/2021</td>
+<td>27/06/2021</td>
 <td>0.2.0</td>
 <td>Sprint 2: Review e Retrospective</td>
 <td><a href="https://github.com/joaomota59">João Lucas S. Mota</a></td>
