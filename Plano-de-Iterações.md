@@ -375,7 +375,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">
 <a href="https://github.com/joaomota59">João Lucas</a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/RodrigoElyel">Rodrigo</a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
-<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Sim</li></ul></td>
 </tr>
 <tr>
 
@@ -420,7 +420,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
-<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Sim</li></ul></td>
 </tr>
 
 
@@ -439,7 +439,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <a href="https://github.com/michael-zero">Michael Lesley</a><br>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
 
-<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Sim</li></ul></td>
 </tr>
 
 
@@ -455,7 +455,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)<a href="https://github.com/joaomota59">João Lucas, </a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Backend</a>)<br></td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
-<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Não</li></ul></td>
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Sim</li></ul></td>
 </tr>
 
 <tr>
@@ -468,7 +468,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)<a href="https://github.com/joaomota59">João Lucas, </a>(<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Backend</a>)<br></td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
-<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Não</li></ul></td>
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Sim</li></ul></td>
 </tr>
 
 
@@ -483,7 +483,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>) 
 <br></td>
 <td align="left"><ul class="contains-task-list"><li class="task-list-item">
-<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Não</li></ul></td>
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked="">Sim</li></ul></td>
 </tr>
 
 
