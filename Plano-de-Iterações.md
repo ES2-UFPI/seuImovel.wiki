@@ -468,6 +468,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <td align="left">Gestão de Imóvel</td>
 <td align="left">Gerenciar Imóvel</td>
 <td align="left">
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/48">#48</a>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/46">#46</a>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/47">#47</a><br/>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/94">#94</a>
