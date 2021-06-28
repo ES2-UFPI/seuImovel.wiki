@@ -348,7 +348,7 @@ async index(request, response){
 
 ```
 
-# Testes - João Lucas e Michael Lesley
+# Testes
 ## Actions - BackEnd
 * Os testes implementados sempre são executados pelas **Actions** do backend.
 * Testes para cadastro de imóvel e configuração do usuário.<br/>
