@@ -532,7 +532,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 ### 🧾 Planejamento
 
-:heavy_check_mark: Favoritar Imóvel: Desenvolver tela e logística(Front e Back) que permitam, ao usuário, favoritar imóvel para permitir, em seguida, um acesso fácil ao imóvel que este ficou interessado e ainda permite que o usuário receba notificações caso o preço do imóvel seja alterado.<br/>
+:heavy_check_mark: Favoritar Imóvel: Desenvolver tela e logística(Front e Back) que permitam, ao usuário, favoritar imóvel. Com isso, em seguida, o usuário terá um acesso fácil aos imóveis que teve interresse na tela de listagem de imóveis favoritados, ademais, essa feature deve ser atrelada com a feature de notificação para permitir que o usuário receba notificações caso o preço do imóvel seja alterado.<br/>
 :heavy_check_mark: Imóveis no Mapa: Desenvolver ajuste na quantidade imóveis exibidos no mapa permitindo que o usuário consiga ter acesso a todos imóveis que já foram cadastrados na plataforma. <br/>
 :heavy_check_mark: Notificação: Desenvolver logistica(Frontend e Backend) que permita que as notificações cheguem ao dispositivo do usuário, automaticamente(push notification), após alguma alteração no preço do imóvel, notificando se o preço diminuiu ou aumentou. <br/>
 :heavy_check_mark: Upgrade Premium: Desenvolver na tela/modal(mudar plano), do SPRINT I, mais possibilidades de plano premium possíveis para o usuário, no qual, cada plano corresponde uma quantidade específica de fotos e imóveis que o usuário pode colocar na plataforma, sendo que a qualidade do plano deve ser diretamente proporcional as vantagens correspondentes(mais imóveis cadastrados e mais fotos por imóvel).<br/>
