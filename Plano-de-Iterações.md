@@ -65,7 +65,7 @@
 
 </table>
 
-# 1º Iteração
+# 1ª Iteração
 ## Informações do Sprint
 <table role="table">
 <thead>
@@ -301,7 +301,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 * Mudança do plano atual para premium ainda não está em funcionamento, apesar de aparecer os planos possíveis na tela.
 
 
-# 2º Iteração
+# 2ª Iteração
 ## Informações do Sprint
 <table role="table">
 <thead>
@@ -580,7 +580,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 ### :pushpin: Testes
 :heavy_check_mark: Clique [aqui](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#testes) para ver os testes realizados neste Sprint.<br/>
 
-# 3º Iteração
+# 3ª Iteração
 
 ## Informações do Sprint
 <table role="table">
