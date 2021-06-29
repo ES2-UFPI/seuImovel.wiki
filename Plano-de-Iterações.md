@@ -1052,18 +1052,18 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 :heavy_check_mark: Padronização Design: Buscar deixar a aplicação padronizada, no que se refere a estilização.<br/>
 :heavy_check_mark: Anúncio - Tela: Colocar nas telas anúncios, para usuários que não tem conta premium.<br/>
 ### :checkered_flag: Implementado
-* Todas tarefas planejadas foram realizadas com sucesso.
+* .........
 
 ## :arrows_counterclockwise: Sprint Retrospective
 
 
 ### :x: Problemas
-:heavy_check_mark: Pequenos bugs após edição de um imóvel e retrocesso para a tela de listagem, as informações do imóvel são alteradas no Firestore, com sucesso, porém as informações contidas na listagem de imóveis não são atualizadas, nem as informações no tela de imóvel no mapa, ou seja as informações não estão sendo compartilhadas e atualizadas com sucesso nessas telas.<br/>
-:heavy_check_mark: Issue relacionada a deleção de imagens do servidor em nuvem durante a edição do imóvel pelo usuário não precisou ser usada, durante o desenvolvimento da aplicação foi notado por alguns integrantes que não haveria necessidade desta issue no momento, apenas durante a remoção do imóvel pelo usuário(cuja issue não faz parte deste Sprint), isso acabou ocasionando uma maior perda de tempo.
+:heavy_check_mark: .........<br/>
+:heavy_check_mark: .........<br/>
 
 ### :ballot_box_with_check: Ações
-:heavy_check_mark: Aprofundar o conhecimento sobre o useContext API para com isso remover o bug de informações após alguma atualização dos dados no servidor cloud.<br/>
-:heavy_check_mark: Fazer mais rodadas no planning poker com intuito de aprofundar ideias sobre o que será desenvolvido, evitando que issues desnecessárias sejam criadas no sprint.<br/>
+:heavy_check_mark: .........<br/>
+:heavy_check_mark: .........<br/>
 
 ### :pushpin: Testes
-:heavy_check_mark: Clique [aqui](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#testes) para ver os testes realizados neste Sprint.<br/>
+:heavy_check_mark: .........<br/>
