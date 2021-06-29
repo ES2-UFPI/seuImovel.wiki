@@ -661,8 +661,8 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 
 
-<td align="left">Gestão de Imóvel</td>
-<td align="left">Listagem de Imóveis</td>
+<td align="left">Configurações do Usuário</td>
+<td align="left">Cadastrar Usuário</td>
 <td align="left">
 
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/1">#1</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/3">#3</a>
@@ -680,8 +680,8 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 
 
-<td align="left">Gestão de Imóvel</td>
-<td align="left">Imóveis no mapa</td>
+<td align="left">Configurações do Usuário</td>
+<td align="left">Deletar Perfil</td>
 <td align="left">
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/2">#2</a>
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/21">#21</a>
@@ -697,7 +697,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 <tr>
 <td align="left">Configuracão do Usuário</td>
-<td align="left">Configuração do Plano do Usuário</td>
+<td align="left">Login</td>
 <td align="left">
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/5">#5</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/6">#6</a>
 </td>
@@ -712,7 +712,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 <tr>
 <td align="left">Configurações do Usuário</td>
-<td align="left">Upgrade Premium</td>
+<td align="left">Cancelamento Premium</td>
 <td align="left">
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/4">#4</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/9">#9</a>
 </td>
@@ -727,7 +727,7 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 <tr>
 <td align="left">Gestão de Imóvel</td>
-<td align="left">Cadastrar Imóvel</td>
+<td align="left">Deletar Imóvel</td>
 <td align="left">
 
 <a href="https://github.com/ES2-UFPI/seuImovel/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/8">#8</a>
@@ -741,8 +741,35 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 </tr>
 
 
+<tr>
+<td align="left">Gestão de Imóvel</td>
+<td align="left">Listagem de Imóveis Cadastrados pelo Usuário</td>
+<td align="left">
 
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/8">#8</a>
 
+</td>
+<td align="left">3</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
+
+<tr>
+<td align="left">Gestão de Imóvel</td>
+<td align="left">Personalizar Drawer</td>
+<td align="left">
+
+<a href="https://github.com/ES2-UFPI/seuImovel/issues/7">#7</a>, <a href="https://github.com/ES2-UFPI/seuImovel/issues/8">#8</a>
+
+</td>
+<td align="left">3</td>
+<td align="left">
+<a href="https://github.com/joaomota59">João Lucas</a>, <a href="https://github.com/michael-zero">Michael Lesley</a> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/backend">Backend</a>)<br><a href="https://github.com/rodrigoelyel">Rodrigo, </a><a href = "https://github.com/icarolelis1"> Icaro <a/> (<a href="https://github.com/ES2-UFPI/seuImovel/labels/frontend">Frontend</a>)</td>
+<td align="left"><ul class="contains-task-list"><li class="task-list-item">
+<input type="checkbox" id="" disabled="" class="task-list-item-checkbox" checked=""> Não</li></ul></td>
+</tr>
 
 </tbody>
 </table>
@@ -786,14 +813,13 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 ### 🧾 Planejamento
 
-:heavy_check_mark: Favoritar Imóvel: Desenvolver tela e logística(Front e Back) que permitam, ao usuário, favoritar imóvel. Com isso, em seguida, o usuário terá um acesso fácil aos imóveis que teve interresse na tela de listagem de imóveis favoritados, ademais, essa feature deve ser atrelada com a feature de notificação para permitir que o usuário receba notificações caso o preço do imóvel seja alterado.<br/>
-:heavy_check_mark: Imóveis no Mapa: Desenvolver ajuste na quantidade imóveis exibidos no mapa permitindo que o usuário consiga ter acesso a todos imóveis que já foram cadastrados na plataforma. <br/>
-:heavy_check_mark: Notificação: Desenvolver logística(Frontend e Backend) que permita que as notificações cheguem ao dispositivo do usuário, automaticamente(push notification), após alguma alteração no preço do imóvel, notificando para o usuário se o preço diminuiu ou aumentou. <br/>
-:heavy_check_mark: Upgrade Premium: Desenvolver na tela/modal(mudar plano), do SPRINT I, mais possibilidades de plano premium possíveis para o usuário, no qual, cada plano corresponde uma quantidade específica de fotos e imóveis que o usuário pode colocar na plataforma, sendo que a qualidade do plano deve ser diretamente proporcional as vantagens correspondentes(mais imóveis cadastrados e mais fotos por imóvel).<br/>
-:heavy_check_mark: Cadastrar Imóvel: Ajustar a tela que começou no SPRINT I, no qual, possa permitir o Cadastro de imóvel com verificação de que as fotos colocadas, pelo usuário, devam ser atreladas ao seu plano atual, ou seja, se o usuário tentar colocar mais fotos além do permitido o sistema proibirá, além disso, deve ser desenvolvida na tela do cadastro a possibilidade de usuário escolher no mapa a localização precisa(latidude e longitude) de seu imóvel. <br/>
-:heavy_check_mark: Gerenciar Imóvel: Desenvolver tela que permita ao usuário editar todas informações do imóveis que ele possui. <br/>
-:heavy_check_mark: Gerenciar Perfil: Desenvolver tela que permita ao usuário editar todas informações pessoais do perfil cadastrado.<br/>
-:heavy_check_mark: Buscar Imóvel: Desenvolver na tela, **imóveis no mapa**, um componente que permita que o usuário busque imóveis numa determinada região de interesse. <br/>
+:heavy_check_mark: Cadastrar Usuário: REFAZER Desenvolver tela e logística(Front e Back) que permitam, ao usuário, favoritar imóvel. Com isso, em seguida, o usuário terá um acesso fácil aos imóveis que teve interresse na tela de listagem de imóveis favoritados, ademais, essa feature deve ser atrelada com a feature de notificação para permitir que o usuário receba notificações caso o preço do imóvel seja alterado.<br/>
+:heavy_check_mark: Deletar Perfil: REFAZER Desenvolver ajuste na quantidade imóveis exibidos no mapa permitindo que o usuário consiga ter acesso a todos imóveis que já foram cadastrados na plataforma. <br/>
+:heavy_check_mark: Login: REFAZER Desenvolver logística(Frontend e Backend) que permita que as notificações cheguem ao dispositivo do usuário, automaticamente(push notification), após alguma alteração no preço do imóvel, notificando para o usuário se o preço diminuiu ou aumentou. <br/>
+:heavy_check_mark: Cancelamento Premium: REFAZER Desenvolver na tela/modal(mudar plano), do SPRINT I, mais possibilidades de plano premium possíveis para o usuário, no qual, cada plano corresponde uma quantidade específica de fotos e imóveis que o usuário pode colocar na plataforma, sendo que a qualidade do plano deve ser diretamente proporcional as vantagens correspondentes(mais imóveis cadastrados e mais fotos por imóvel).<br/>
+:heavy_check_mark: Deletar imóvel: REFAZER Ajustar a tela que começou no SPRINT I, no qual, possa permitir o Cadastro de imóvel com verificação de que as fotos colocadas, pelo usuário, devam ser atreladas ao seu plano atual, ou seja, se o usuário tentar colocar mais fotos além do permitido o sistema proibirá, além disso, deve ser desenvolvida na tela do cadastro a possibilidade de usuário escolher no mapa a localização precisa(latidude e longitude) de seu imóvel. <br/>
+:heavy_check_mark: Listagem de Imóveis Cadastrados pelo Usuário: REFAZER Desenvolver tela que permita ao usuário editar todas informações do imóveis que ele possui. <br/>
+:heavy_check_mark: Personalizar Drawer: REFAZER Desenvolver tela que permita ao usuário editar todas informações pessoais do perfil cadastrado.<br/>
 
 ### :checkered_flag: Implementado
 * Todas tarefas planejadas foram realizadas com sucesso.
