@@ -746,3 +746,68 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 
 </tbody>
 </table>
+
+## Avaliação de Desempenho
+
+<table role="table">
+<thead>
+<tr>
+<th>Membro</th>
+<th>Desempenho</th>
+<th>Avaliação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/joaomota59">João Lucas Mota</a></td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><a href="https://github.com/michael-zero">Michael Lesley</a></td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><a href="https://github.com/icarolelis1">Ícaro Lelis</a></td>
+<td>Não cumpriu uma das propostas da Reunião diária.</td>
+<td>0.9</td>
+</tr>
+</tbody>
+</table>
+
+
+## :octocat: Sprint Review
+
+### 🧾 Planejamento
+
+:heavy_check_mark: Favoritar Imóvel: Desenvolver tela e logística(Front e Back) que permitam, ao usuário, favoritar imóvel. Com isso, em seguida, o usuário terá um acesso fácil aos imóveis que teve interresse na tela de listagem de imóveis favoritados, ademais, essa feature deve ser atrelada com a feature de notificação para permitir que o usuário receba notificações caso o preço do imóvel seja alterado.<br/>
+:heavy_check_mark: Imóveis no Mapa: Desenvolver ajuste na quantidade imóveis exibidos no mapa permitindo que o usuário consiga ter acesso a todos imóveis que já foram cadastrados na plataforma. <br/>
+:heavy_check_mark: Notificação: Desenvolver logística(Frontend e Backend) que permita que as notificações cheguem ao dispositivo do usuário, automaticamente(push notification), após alguma alteração no preço do imóvel, notificando para o usuário se o preço diminuiu ou aumentou. <br/>
+:heavy_check_mark: Upgrade Premium: Desenvolver na tela/modal(mudar plano), do SPRINT I, mais possibilidades de plano premium possíveis para o usuário, no qual, cada plano corresponde uma quantidade específica de fotos e imóveis que o usuário pode colocar na plataforma, sendo que a qualidade do plano deve ser diretamente proporcional as vantagens correspondentes(mais imóveis cadastrados e mais fotos por imóvel).<br/>
+:heavy_check_mark: Cadastrar Imóvel: Ajustar a tela que começou no SPRINT I, no qual, possa permitir o Cadastro de imóvel com verificação de que as fotos colocadas, pelo usuário, devam ser atreladas ao seu plano atual, ou seja, se o usuário tentar colocar mais fotos além do permitido o sistema proibirá, além disso, deve ser desenvolvida na tela do cadastro a possibilidade de usuário escolher no mapa a localização precisa(latidude e longitude) de seu imóvel. <br/>
+:heavy_check_mark: Gerenciar Imóvel: Desenvolver tela que permita ao usuário editar todas informações do imóveis que ele possui. <br/>
+:heavy_check_mark: Gerenciar Perfil: Desenvolver tela que permita ao usuário editar todas informações pessoais do perfil cadastrado.<br/>
+:heavy_check_mark: Buscar Imóvel: Desenvolver na tela, **imóveis no mapa**, um componente que permita que o usuário busque imóveis numa determinada região de interesse. <br/>
+
+### :checkered_flag: Implementado
+* Todas tarefas planejadas foram realizadas com sucesso.
+
+## :arrows_counterclockwise: Sprint Retrospective
+
+
+### :x: Problemas
+:heavy_check_mark: Pequenos bugs após edição de um imóvel e retrocesso para a tela de listagem, as informações do imóvel são alteradas no Firestore, com sucesso, porém as informações contidas na listagem de imóveis não são atualizadas, nem as informações no tela de imóvel no mapa, ou seja as informações não estão sendo compartilhadas e atualizadas com sucesso nessas telas.<br/>
+:heavy_check_mark: Issue relacionada a deleção de imagens do servidor em nuvem durante a edição do imóvel pelo usuário não precisou ser usada, durante o desenvolvimento da aplicação foi notado por alguns integrantes que não haveria necessidade desta issue no momento, apenas durante a remoção do imóvel pelo usuário(cuja issue não faz parte deste Sprint), isso acabou ocasionando uma maior perda de tempo.
+
+### :ballot_box_with_check: Ações
+:heavy_check_mark: Aprofundar o conhecimento sobre o useContext API para com isso remover o bug de informações após alguma atualização dos dados no servidor cloud.<br/>
+:heavy_check_mark: Fazer mais rodadas no planning poker com intuito de aprofundar ideias sobre o que será desenvolvido, evitando que issues desnecessárias sejam criadas no sprint.<br/>
+
+### :pushpin: Testes
+:heavy_check_mark: Clique [aqui](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#testes) para ver os testes realizados neste Sprint.<br/>
