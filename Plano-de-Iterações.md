@@ -57,6 +57,15 @@
 </tbody>
 
 
+<tr>
+<td>27/06/2021</td>
+<td>0.3.0</td>
+<td>Sprint 3: Planejamento</td>
+<td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
+</tr>
+</tbody>
+
+
 
 
 </tbody>
