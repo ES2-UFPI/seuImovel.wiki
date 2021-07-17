@@ -356,7 +356,7 @@ async index(request, response){
 ![Testes no Actions](https://imgur.com/j7KC6nf.png)
 
 * Testes Perfil do usuário<br/>
-![Testes do Perfil](https://imgur.com/rF29936.png)
+![Testes do Perfil](https://imgur.com/oMfsLnN.png)
 
 
 * Arquivo de teste
