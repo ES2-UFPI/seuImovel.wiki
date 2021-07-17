@@ -352,8 +352,11 @@ async index(request, response){
 ### ## **Elaborados por João Lucas e Michael Lesley**
 ## Actions - BackEnd
 * Os testes implementados sempre são executados pelas **Actions** do backend.
-* Testes para cadastro de imóvel e configuração do usuário.<br/>
+* Testes para cadastro de imóvel e configuração do usuário<br/>
 ![Testes no Actions](https://imgur.com/j7KC6nf.png)
+
+* Testes Perfil do usuário<br/>
+![Testes do Perfil](https://imgur.com/rF29936.png)
 
 
 * Arquivo de teste
@@ -362,9 +365,10 @@ async index(request, response){
 const assert = require('assert');
 const Imovel = require('../src/classes/imovel')//classe imóvel
 const ConfigUsuario = require('../src/classes/ConfigUsuario')
+const PerfilUsuario = require('../src/classes/PerfilUsuario')
 
 // plano, descricaoPlano, notificacoes, raioNotificacoes
-const configUsuario = new ConfigUsuario("premium","Plano de até 7 imóveis e até 7 fotos por imóvel",false,20)
+const configUsuario = new ConfigUsuario("premium","Plano de até 7 imóveis e até 7 fotos por imóvel",false,7,7,6)
 
 const imovel1 = new Imovel(
     '05458903201', 
@@ -381,6 +385,9 @@ const imovel1 = new Imovel(
     'Venda', 
     500000)
 
+const Perfil = new PerfilUsuario('2221110003','joaomota59@hotmail.com','11/02/1998','João Lucas',86999221344)
+
+
 
 //Teste da Configuração
 describe("Testes da Configuração",()=>{//dentro do decribe que serão colocados os testes
@@ -393,13 +400,22 @@ describe("Testes da Configuração",()=>{//dentro do decribe que serão colocado
         assert.strictEqual(configUsuario.descricaoPlano,"Plano de até 7 imóveis e até 7 fotos por imóvel")
     })
 
-    it("Conferindo se a notificação está ativada", () => {
+    it("Conferindo se a notificação está desativada", () => {
         assert.strictEqual(configUsuario.notificacoes,false)
     })
 
-    it("Conferindo o raio da notificação", () => {
-        assert.strictEqual(configUsuario.raioNotificacoes,20)
+    it("Conferindo se a quantidade máxima de imagens está correta", () => {
+        assert.strictEqual(configUsuario.quantImagens,7)
     })
+
+    it("Conferindo se a quantidade máxima de imóveis está correta", () => {
+        assert.strictEqual(configUsuario.quantImoveis,7)
+    })
+
+    it("Conferindo se a quantidade atual de imóveis está correta", () => {
+        assert.strictEqual(configUsuario.quantAtualImoveis,6)
+    })
+
 
 })
 
@@ -448,7 +464,7 @@ describe("Testes Imóvel",()=>{//dentro do decribe que serão colocados os teste
         assert.strictEqual(imovel1.longitude,-42.7955821)
     })
 
-    it("Conferindo se as imagens passadas estão correts",()=>{
+    it("Conferindo se as imagens passadas estão corretas",()=>{
         assert.strictEqual(imovel1.imagens[0],'https://resizedimgs.zapimoveis.com.br/crop/272x224/vr.images.sp/54dfc9f4a92cc0f90b4f737988369abc.jpg')
         assert.strictEqual(imovel1.imagens[1],'https://imagens-revista.vivadecora.com.br/uploads/2020/03/arquitetura-para-casas-de-luxo-modernas-com-piscina-Foto-Pinterest.jpg')
     })
@@ -466,46 +482,30 @@ describe("Testes Imóvel",()=>{//dentro do decribe que serão colocados os teste
     })
 
 })
-```
 
-* Classe Configurações do Usuário
-> functions/src/classes/ConfigUsurio.js
-```javascript
-module.exports = class ConfigUsuario {
-    constructor(plano, descricaoPlano, notificacoes, raioNotificacoes) {
-      this.plano = plano, 
-      this.descricaoPlano = descricaoPlano,
-      this.notificacoes = Boolean(notificacoes), 
-      this.raioNotificacoes = Number(raioNotificacoes) 
-    }
-}
+describe("Testes Perfil do Usuário",()=>{//dentro do decribe que serão colocados os testes
 
-```
+    it("Conferindo se o Cpf está correto",()=>{
+        assert.strictEqual(Perfil.cpf,'2221110003')
+    })
 
+    it("Conferindo se o E-mail passado está correto",()=>{
+        assert.strictEqual(Perfil.email,'joaomota59@hotmail.com')
+    })
 
+    it("Conferindo se o nascimento passado está correto",()=>{
+        assert.strictEqual(Perfil.nascimento,'11/02/1998')
+    })
 
-* Classe Imóvel
-> functions/src/classes/imovel.js
-```javascript
-module.exports = class imovel {
-    constructor(cpf, descricao, numero, banheiros, complemento, dimensao, imagens, latitude, longitude, proprietario, quartos, tipo, valor) {
-        this.cpf = String(cpf);
-        this.descricao = String(descricao);
-        this.numero = parseInt(String(numero));
-        this.banheiros = parseInt(String(banheiros));
-        this.complemento = String(complemento);
-        this.dimensao = Number(dimensao);
-        this.imagens = imagens;
-        this.latitude = Number(latitude);
-        this.longitude = Number(longitude);
-        this.proprietario = String(proprietario);
-        this.quartos = parseInt(String(quartos));
-        this.tipo = String(tipo);
-        this.valor = Number(valor);
-    }
+    it("Conferindo se o nome passado está correto",()=>{
+        assert.strictEqual(Perfil.proprietario,'João Lucas')
+    })
 
-  
-}
+    it("Conferindo se o nome passado está correto",()=>{
+        assert.strictEqual(Perfil.telefone,86999221344)
+    })
+
+})
 ```
 
 
