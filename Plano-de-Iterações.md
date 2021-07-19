@@ -63,6 +63,22 @@
 <td>Sprint 3: Planejamento</td>
 <td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
 </tr>
+
+
+<tr>
+<td>29/06/2021</td>
+<td>0.3.0</td>
+<td>Sprint 3: Avaliação de Desempenho</td>
+<td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
+</tr>
+
+
+<tr>
+<td>29/06/2021</td>
+<td>0.3.0</td>
+<td>Sprint 3: Review e Retrospective</td>
+<td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
+</tr>
 </tbody>
 
 
