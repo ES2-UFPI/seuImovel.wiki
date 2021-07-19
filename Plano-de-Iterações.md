@@ -1042,12 +1042,12 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <tr>
 <td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
 <td>Executou com êxito as atividades propostas.</td>
-<td>1.1</td>
+<td>1.0</td>
 </tr>
 <tr>
 <td><a href="https://github.com/icarolelis1">Ícaro Lelis</a></td>
-<td>Não cumpriu uma das propostas da Reunião diária.</td>
-<td>0.9</td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
 </tr>
 </tbody>
 </table>
