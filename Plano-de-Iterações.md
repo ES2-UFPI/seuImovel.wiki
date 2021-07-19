@@ -1031,23 +1031,23 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <tbody>
 <tr>
 <td><a href="https://github.com/joaomota59">João Lucas Mota</a></td>
-<td>...........................................</td>
-<td>...</td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
 </tr>
 <tr>
 <td><a href="https://github.com/michael-zero">Michael Lesley</a></td>
-<td>...........................................</td>
-<td>...</td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.0</td>
 </tr>
 <tr>
 <td><a href="https://github.com/RodrigoElyel">Rodrigo Elyel</a></td>
-<td>...........................................</td>
-<td>...</td>
+<td>Executou com êxito as atividades propostas.</td>
+<td>1.1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/icarolelis1">Ícaro Lelis</a></td>
-<td>...........................................</td>
-<td>...</td>
+<td>Não cumpriu uma das propostas da Reunião diária.</td>
+<td>0.9</td>
 </tr>
 </tbody>
 </table>
