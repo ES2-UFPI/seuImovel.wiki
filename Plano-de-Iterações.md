@@ -618,15 +618,15 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 <tbody>
 <tr>
 <td align="left">Data de Início</td>
-<td align="left">??/06/2021</td>
+<td align="left">29/06/2021</td>
 </tr>
 <tr>
 <td align="left">Data de Término</td>
-<td align="left">??/07/2021</td>
+<td align="left">19/07/2021</td>
 </tr>
 <tr>
 <td align="left">Total de Pontos</td>
-<td align="left">??</td>
+<td align="left">85</td>
 </tr>
 <tr>
 <td align="left">Duração</td>
