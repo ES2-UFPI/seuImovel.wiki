@@ -1059,18 +1059,16 @@ Nossas issues foram criadas pensando tanto na parte do backend quanto do fronten
 :heavy_check_mark: Padronização Design: Buscar deixar a aplicação padronizada, no que se refere a estilização.<br/>
 :heavy_check_mark: Anúncio - Tela: Colocar nas telas anúncios, para usuários que não tem conta premium.<br/>
 ### :checkered_flag: Implementado
-* .........
+* Todas tarefas planejadas foram realizadas com sucesso.
 
 ## :arrows_counterclockwise: Sprint Retrospective
 
 
 ### :x: Problemas
-:heavy_check_mark: .........<br/>
-:heavy_check_mark: .........<br/>
+:heavy_check_mark: Tivemos problemas com apenas um integrante da equipe, que surgiu um BUG no projeto dele, especificamente em 'node_modules', que demorou para ele conseguir resolver<br/>
 
 ### :ballot_box_with_check: Ações
-:heavy_check_mark: .........<br/>
-:heavy_check_mark: .........<br/>
+:heavy_check_mark: Ter um conhecimento mais profundo sobre o próprio React-Native para poder conseguir resolver o bug na sua biblioteca<br/>
 
 ### :pushpin: Testes
-:heavy_check_mark: .........<br/>
+:heavy_check_mark: Clique [aqui](https://github.com/ES2-UFPI/seuImovel/wiki/Tutoriais#testes) para ver os testes realizados neste Sprint.<br/>
